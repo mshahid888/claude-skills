@@ -1,0 +1,1299 @@
+[0.0] In the next 60 minutes or so, I'm going
+[2.1] to teach you everything you need to know
+[4.3] about getting your website ranking on
+[6.2] Google and [music] showing up in AI
+[8.6] search results, even if you're a
+[10.6] complete beginner. [music]
+[12.4] And at the end, I'll give you a 30-day
+[14.6] action plan, so you know exactly what to
+[17.4] do when this video ends. This video will
+[20.4] be very comprehensive, so feel free to
+[23.6] watch in multiple settings or go
+[25.5] straight to the sections most relevant
+[27.7] to you via the timestamps in the
+[29.7] description. Okay, so first we have to
+[32.5] address the elephant in the room. AI
+[34.7] chatbots are answering questions, AI
+[37.0] overviews are taking over Google, and
+[38.8] everywhere you look, someone is claiming
+[41.2] SEO is dead, for real this time. So, if
+[44.2] you're wondering whether SEO is still
+[45.7] worth your time, I mean, that's a fair
+[47.4] question, but here are the facts. Google
+[50.5] still processes billions of searches
+[53.0] every single day. That number grew 20%
+[56.2] last year, and Google sends 190 times
+[60.0] more traffic to websites than ChatGPT.
+[62.9] Google is not shrinking, but the way
+[64.9] people find information is changing.
+[69.4] There are now two places your business
+[71.1] needs to show up, traditional search and
+[74.1] AI-powered search. This video covers
+[77.0] both. And here's something the folks
+[79.1] selling expensive GEO services don't
+[81.8] want you to know. Those AI assistants,
+[84.6] they're built on top of traditional
+[86.5] search infrastructure. ChatGPT uses
+[89.6] Bing's index when it searches the web.
+[92.2] Perplexity runs its own crawler, but
+[94.3] still leans heavily on Bing's index
+[96.7] underneath. Even the ones building their
+[99.0] own indexes, like Perplexity, are
+[101.3] crawling the same pages that already
+[103.4] rank in traditional search. So, if your
+[106.3] site doesn't show up in Google or Bing,
+[109.2] there's a good chance it's invisible to
+[111.2] AI assistants, too. SEO is not competing
+[114.6] with AI search, it's the foundation AI
+[117.6] search is built on. Learning SEO means
+[120.4] learning to show up everywhere, and by
+[122.6] the end of this video, you'll have
+[124.4] everything you need to do just that.
+[127.2] Chapter one, what SEO actually is. SEO
+[131.2] has historically stood for search engine
+[133.9] optimization, but as of late, I'm much
+[136.6] more inclined to Ashley Laddell's
+[138.4] definition, search everywhere
+[140.8] optimization. In a sentence, SEO is
+[143.2] getting your website to show up wherever
+[145.6] people search for things related to your
+[147.8] business or the solutions you provide.
+[150.6] That's it. Everything else is details.
+[153.5] Uh admittedly, there are a lot of
+[155.4] details. Google search works in three
+[158.0] steps. Crawl, index, and rank.
+[161.8] Crawling is when Google sends automated
+[164.0] bots to read every page on the internet,
+[166.3] or at least the vast majority of them.
+[169.0] They follow links from page to page,
+[171.3] reading everything they find in code.
+[174.4] Indexing is the process of Google
+[176.1] storing what those bots find in a
+[178.4] massive library, its index. If your page
+[181.5] isn't in the index, it can't show up in
+[183.8] search results, simple as that.
+[186.0] And lastly, ranking. When someone
+[188.5] searches, Google looks through its index
+[190.8] and picks the results it thinks are the
+[192.5] most relevant, most trustworthy, and
+[194.9] most useful. The order that it puts them
+[197.2] in, that's the ranking, and that is what
+[199.7] we're trying to influence. Now, let me
+[201.3] show you what a search results page
+[203.2] actually looks like right now. At the
+[205.2] top, you might see an AI overview. This
+[208.3] is relatively new in Google's history,
+[211.2] Google's AI summarizing an answer
+[213.6] directly in the results. Below that,
+[216.5] sponsored ads, then the organic results,
+[219.9] the ones you can earn through SEO. Over
+[222.2] here, people also ask boxes, sometimes
+[225.1] you'll see video carousels, a local map
+[227.8] pack if the search has a location angle,
+[230.0] or knowledge panels. Basically, we've
+[233.0] come a long way from 10 blue links,
+[236.8] and our SEO strategy needs to reflect
+[239.0] that. So, how does SEO directly impact
+[242.1] your business? Well, I think it's
+[243.6] important to clarify, you shouldn't
+[245.8] ultimately have an SEO goal. You should
+[248.0] have a business goal, more customers,
+[250.5] more revenue, more leads. SEO is one of
+[253.6] the most reliable ways to get there,
+[255.4] because you're reaching people at the
+[257.0] exact moment they're looking for what
+[259.2] you sell. I mean, think about it, when
+[260.9] you're on your phone, scrolling
+[262.7] Instagram, and you see an ad, you're
+[264.9] interrupted. You were in the middle of
+[266.2] doing something, and someone showed you
+[267.8] their ad. Someone who Googles "best
+[270.4] proposal software for agencies" is
+[272.6] actively looking for a solution. They
+[274.9] have a problem, they want answers. Now,
+[277.4] SEO puts your business in front of them
+[279.8] at that moment. Hopefully.
+[282.2] The difference is intent, and that's
+[284.4] what makes SEO so valuable. Now, to make
+[287.0] this real, I'm going to look at three
+[288.6] different businesses throughout the
+[290.0] course of this video, a SaaS company
+[292.2] that sells proposal software, an
+[294.1] e-commerce brand that sells specialty
+[295.9] coffee, and a managed cybersecurity
+[298.4] platform that protects small and
+[300.1] mid-size businesses. Because, despite
+[302.3] what you may have heard, SEO is not a
+[304.6] one-size-fits-all strategy. The mindset,
+[307.6] workflows, and principles are the same,
+[309.5] but the decisions you make change
+[311.1] completely depending on your business.
+[313.0] I'll show you what I mean throughout the
+[314.4] video. So, I've run dozens and dozens of
+[316.5] SEO campaigns for clients, and before I
+[318.7] make a single change on the website, I
+[320.9] always ask one key question. What are
+[323.6] people actually searching for, and what
+[326.0] do they want when they search it? That
+[328.3] second part is so important that it gets
+[330.3] its own chapter.
+[332.2] Chapter two, mastering search intent.
+[335.3] Before we get into keyword research,
+[337.0] tools, or any tactics, you need to
+[339.2] understand the single most important
+[341.1] concept in SEO, and it's called search
+[343.9] intent. So, every time someone types
+[346.7] something into Google, they're looking
+[348.8] for something specific, and your job is
+[351.6] to figure out what that is and give it
+[353.9] to them.
+[354.8] Broadly speaking, there are four types
+[357.0] of intent. Let's look at a few example
+[359.2] keywords.
+[360.3] "How to train your puppy." This is
+[362.7] informational. They want to learn
+[364.4] something.
+[365.5] "Best dog training classes." This is
+[368.2] commercial. They're willing to spend
+[369.9] money to solve their problem, but
+[371.6] they're not quite sure what they want to
+[373.6] buy. They're comparing options. Next,
+[376.9] "dog training class near me sign up."
+[380.2] This is transactional. They're willing
+[382.4] to spend their money, they know the
+[383.9] broad category of the thing they want to
+[385.8] spend their money on, and they're ready
+[388.0] to buy.
+[389.2] Lastly, "PetSmart dog training." This is
+[392.9] navigational or branded intent, either
+[395.5] one works. The sale is as good as one.
+[398.0] They're basically just using Google as a
+[399.8] digital Uber driver to take them to the
+[402.0] brand's website. So, how do you figure
+[404.3] out search intent? It's actually super
+[406.6] simple. You just Google your keyword,
+[409.1] and you look at what's ranking. That's
+[410.9] what Google thinks the intent is. Now,
+[413.1] Google has already done the research for
+[415.2] you. The top 10 results are Google
+[417.3] telling you exactly what this searcher
+[419.4] wants, and your job is to match that
+[422.0] intent and do [music] it better than
+[424.1] anyone else. By the way, SERP is just an
+[427.2] acronym for search engine results page.
+[429.9] Every keyword has their own, and due to
+[432.1] a variety of factors, they change quite
+[434.4] a bit.
+[435.4] Now, quick rule of thumb. The shorter
+[437.7] the keyword, usually the more
+[439.7] competitive, higher volume, and less
+[442.4] useful it is. For example, take the
+[445.0] keyword coffee. Over 650,000 searches in
+[448.8] a month in the US alone. It sounds
+[450.8] awesome. But Google doesn't know what
+[453.2] the heck you want. The SERP is a mess,
+[455.9] shops, definitions, news, brands, every
+[459.4] major site on the internet is competing
+[461.3] for it.
+[462.3] What do you want?
+[464.8] What do you want? It's not that simple.
+[467.2] >> What do you want? Now, try "best dark
+[471.2] roast coffee beans for espresso."
+[472.9] [music]
+[473.7] It's a lower volume, maybe a few hundred
+[475.4] searches a month, but man, look at that
+[477.1] SERP. All comparison posts and buying
+[479.9] guides, the intent is crystal clear. The
+[483.1] competition, it's a fraction of what
+[485.2] coffee attracts. Now, SEOs call these
+[488.0] long-tail keywords, longer, more
+[490.6] specific phrases. They've got lower
+[493.0] volume individually, but the intent is
+[495.4] focused. The competition is very
+[497.4] manageable. And taken together, they can
+[499.6] send your site a respectable amount of
+[501.6] traffic. Now, if your site is newer,
+[503.6] this is where you start. You build
+[506.0] authority on the long-tail keywords, and
+[508.3] then you work your way up to the big
+[510.5] ones as the business requires. But, I'm
+[513.3] getting ahead of myself, we're going to
+[514.6] talk a lot about keyword research and
+[516.9] prioritization later in the video. For
+[519.4] now, I want you to do something. I want
+[521.3] you to pause this video, or just open
+[523.5] another tab while you're watching, and
+[525.4] Google your main keyword, the thing that
+[527.9] you want your customers to know you the
+[530.4] most for, and look at the top results.
+[533.5] What type of content is ranking? Blog
+[535.7] posts, product pages, tools, YouTube
+[538.6] videos? That's the intent. Now, remember
+[541.3] that, it'll come in handy later in the
+[543.0] video. Now, let's talk about intent in
+[545.4] the AI era. So, AI overviews aren't just
+[548.6] showing up for informational queries
+[550.5] anymore. Google's AI now summarizes
+[553.1] results across all types of searches,
+[555.2] including commercial and transactional.
+[558.4] That means even when someone is
+[559.9] comparing products or ready to buy,
+[562.5] Google might answer them before they
+[564.1] click a single link. This is called
+[566.9] zero-click marketing, and it's got
+[569.0] consumers making entire buying decisions
+[571.9] completely outside of your brand's
+[573.9] ecosystem. So, your content needs to go
+[576.7] deeper than whatever that summary covers
+[579.2] to earn the click. Surface-level content
+[582.3] will not cut it anymore, and we'll talk
+[584.9] way more about how to create content
+[586.9] like that in the chapter on content
+[589.2] creation and on-page optimization. So,
+[591.7] now that you understand intent, let's
+[593.8] move on to the lifeblood of any SEO
+[596.6] strategy, keywords.
+[599.4] Chapter three, finding the right
+[602.1] keywords. So, as we've covered, a
+[604.4] keyword is the phrase someone types into
+[607.4] Google. Doesn't matter how many words it
+[609.3] is, by the way. Keyword can be one word,
+[611.8] five words, 10 words, 20 words. In fact,
+[614.4] I don't even really think there's a
+[615.6] limit. I think you could probably paste
+[617.0] a whole essay into Google.
+[618.8] But, that's beside the point. Your job
+[620.6] is to figure out which phrases matter
+[623.1] for your business, and then build pages
+[626.6] that rank for them. But, not all
+[628.8] keywords are created equal. I use a
+[631.5] framework I call the keyword sweet spot.
+[634.6] Four attributes that make a keyword
+[637.0] worth targeting. The first is demand.
+[640.2] Are people actually searching for this?
+[642.5] If nobody's Googling it, ranking number
+[644.9] one has little benefit. See, I've worked
+[647.9] with many clients who have ideas that
+[651.3] they feel are important to their
+[653.6] audience, which is certainly valuable
+[656.0] from a thought leadership perspective.
+[657.7] Just don't expect to get a ton of
+[659.6] organic traffic to those topics. The
+[661.9] second is fit. Where does the keyword
+[665.3] sit in your funnel? Is it someone just
+[668.6] learning about the topic or someone
+[670.6] ready to buy? Is it relevant enough to
+[673.0] the products or services you're offering
+[675.0] or the audience you're reaching? Each of
+[677.0] these can be valuable, but you need to
+[678.9] know which one you're dealing with. The
+[681.0] next attribute is intent. You already
+[683.9] understand this from the last chapter.
+[686.1] What does the searcher actually want,
+[688.7] and can you satisfy that want? If that's
+[691.6] a YouTube video, which are very common
+[693.7] appearances in the modern SERP, well,
+[696.3] you better get your Tarantino on because
+[698.0] you're going to need to film a YouTube
+[699.3] video if you want to rank. Lastly, we
+[701.4] have keyword difficulty. Can you
+[704.1] realistically rank for this given your
+[706.0] site's current authority? A brand new
+[708.4] website is not going to outrank Amazon
+[710.8] for running shoes, but it might have a
+[713.5] fighting chance for a less competitive
+[715.5] keyword like best running shoes for flat
+[718.2] feet in winter. You won't always find
+[721.0] keywords that score highly on all four
+[723.2] metrics. In fact, sometimes they can be
+[725.2] unicorns, but if you do find those
+[727.6] keywords, you should absolutely
+[729.3] prioritize ranking for them. So, let me
+[731.9] show you how this works in practice with
+[734.3] two real companies.
+[736.5] PandaDoc sells proposal software. The
+[739.4] keyword contract template gets
+[741.6] approximately 300,000 searches a month.
+[745.1] Now, nobody who's searching that is
+[746.6] buying proposal software today, at least
+[748.7] not likely. Conventional wisdom would
+[750.5] say, "Skip it." But, PandaDoc
+[752.8] consistently ranks highly for contract
+[755.0] template. Their template directory
+[756.4] drives hundreds of thousands of visits
+[758.8] every month, and here's the play. Watch
+[761.1] this. Free template download, email
+[763.6] capture, nurture sequence, product
+[766.3] sign-up. That top of funnel keyword
+[768.8] feeds their entire pipeline. Now,
+[771.4] contract template is not a bad keyword.
+[774.0] It's just a top of funnel keyword, and
+[775.8] it's brilliant if you have a plan for
+[777.8] what happens after someone lands on the
+[780.2] page.
+[781.3] And by the way, if you ever need a dog
+[784.4] breeding contract template, apparently,
+[786.9] PandaDoc's got you covered. Now, look at
+[788.9] Counter Culture Coffee. The keyword pour
+[792.0] over coffee has around 34,000 searches a
+[795.1] month. Now, does Counter Culture get a
+[798.0] lot of immediate purchases from that
+[800.1] keyword?
+[801.3] Maybe. Probably not, though.
+[803.7] Those people could be looking for pour
+[805.6] over coffee near them or trying to
+[807.2] understand what it is or how to do it.
+[810.2] Counter Culture gets this, and they
+[812.0] don't try to target that keyword with a
+[814.2] conversion focused page. Instead, they
+[817.2] rank high for that keyword with a brew
+[819.8] guide on their blog. They also rank
+[823.0] highly for pour over coffee ratio at
+[826.3] 10,000 searches, as well as cold brew
+[829.5] ratio at 6,800 and coffee brewing
+[832.6] methods at 5,200.
+[835.4] All educational content. They became an
+[838.0] authority in specialty coffee through
+[840.2] tutorials, thus building trust, and the
+[843.2] product sales followed.
+[845.0] >> [music]
+[846.0] >> And the important thing to know is where
+[847.9] each keyword sits in your funnel, and to
+[850.4] have a strategy for that particular
+[852.4] stage. A keyword without a conversion
+[854.7] path is just wasted traffic. It's vanity
+[857.4] metrics. A keyword with a conversion
+[859.7] path could be an automated pipeline for
+[861.9] your business. Okay, so how do we,
+[864.4] number one, identify the terms our
+[866.5] target customers are searching for, and
+[868.6] number two, evaluate them against the
+[871.0] keyword sweet spot framework? So, I like
+[874.0] to break up the keyword research process
+[876.0] into three separate disciplines to keep
+[878.6] things nice and organized. Number one,
+[881.3] keyword ideation. Number two, keyword
+[884.4] validation. And number three, keyword
+[887.3] clustering. Now, there are so many ways
+[889.9] to find keyword ideas. If I explained
+[892.1] all of them, this video would be three
+[893.8] hours long. So, I'm going to rapid-fire
+[896.1] through some techniques, and you should
+[897.4] feel free to pause or rewind the video
+[900.0] as you try them yourself. Now, if you
+[902.0] already have it set up, Google Search
+[903.8] Console is by far your single best
+[906.2] source of keyword ideas. It shows you
+[908.8] exactly what people are searching for to
+[911.1] find your site straight from Google's
+[913.7] own data. You simply cannot get more
+[916.4] [clears throat] accurate than this.
+[917.7] Start typing your topic into Google and
+[919.9] watch what it suggests. Those are real
+[922.5] searches real people are making right
+[925.1] now. Every people also ask box on Google
+[928.3] is a keyword goldmine. Click one, more
+[931.3] appear, and you can mine a dozen content
+[934.3] ideas in minutes.
+[936.3] Scroll to the bottom of any Google
+[937.9] results page, and you'll find a section
+[939.7] called people also search for. This is
+[942.3] Google literally telling you what else
+[944.5] people search for around your topic. You
+[947.7] can find the subreddits where your
+[949.0] customers hang out and read how they
+[951.0] describe their problems. That language
+[953.2] is often the exact phrasing they type
+[955.7] into Google. You can paste your sitemap
+[957.9] URL into ChatGPT and ask it to identify
+[961.4] content gaps. [music]
+[962.9] It'll cross-reference your existing
+[964.4] pages against what a site like yours
+[966.6] should cover. You can also paste a
+[968.6] competitor sitemap in and see what
+[970.8] they're covering that you are not. You
+[972.8] can ask an AI assistant, "Give me 30
+[975.0] questions someone would ask before
+[976.5] buying your [music] product category."
+[978.6] You'll get a seed list in 15 seconds
+[980.6] that would have taken 20 minutes to
+[982.3] brainstorm alone. Now, Surfer also has a
+[984.8] completely free Chrome extension called
+[987.2] Keyword Surfer. Install it, and you'll
+[989.5] see search volume, CPC, and related
+[992.5] keyword ideas right inside Google every
+[995.3] time you search. I don't leave home
+[996.9] without it. Now, any of these methods
+[999.0] will give you tons of ideas. But, ideas
+[1002.7] are cheap, and they may not even be a
+[1004.5] good fit for your business, which is
+[1006.6] where step two, keyword validation,
+[1009.2] comes into play. So, keyword validation
+[1011.6] is the process of taking all these
+[1013.5] keyword ideas that we've curated,
+[1015.4] assessing their search volume,
+[1017.3] difficulty, business fit, and intent,
+[1020.6] and figuring out which to target first
+[1023.4] to best benefit your business.
+[1025.7] If this is the first you're hearing
+[1027.0] about this process, I have very good
+[1029.4] news for you, dear reader. You have
+[1030.9] entered SEO at the perfect time. The
+[1033.4] same AI technology that people think is
+[1035.5] killing SEO has made keyword validation
+[1038.7] and clustering and research, for that
+[1040.5] matter, dramatically faster and easier.
+[1044.0] What used to take days now takes
+[1046.5] minutes.
+[1047.6] So, there are two ways to do this. The
+[1049.7] DIY route is to connect an SEO data API
+[1053.8] to an AI coding tool and have it pull
+[1056.6] search volumes, difficulty scores, and
+[1059.2] intent classifications for you. It takes
+[1061.6] some technical setup, but it's the
+[1062.9] cheapest option if you're comfortable
+[1064.9] tinkering. Now, if you'd rather skip the
+[1067.2] setup entirely, Surfer handles keyword
+[1069.8] validation in one screen. You simply
+[1072.5] paste your keywords in, you get search
+[1074.6] volume, difficulty, and intent without
+[1077.1] touching an API. Now, either way, once
+[1079.4] you've validated your keywords, the next
+[1081.4] step is organizing them. Because a giant
+[1083.9] spreadsheet of keywords, even validated
+[1086.5] keywords, really doesn't do you much
+[1088.4] good if they're not organized or
+[1090.6] prioritized. Now, keyword clustering,
+[1093.3] step three, is the process of taking
+[1095.7] keywords that naturally belong together,
+[1098.4] either because they're topically related
+[1100.5] or because Google regards them as
+[1102.4] meaning the same thing, and grouping
+[1105.0] them. Surfer's keyword research
+[1107.0] automates this for your entire website.
+[1109.6] You just enter a seed topic, and it maps
+[1111.8] out every cluster you should be covering
+[1114.7] with pre-grouped keywords you can start
+[1117.0] writing about straight in the content
+[1119.2] editor. While keyword targets for
+[1121.2] Counter Culture, PandaDoc, and Huntress
+[1124.0] will likely all have very different
+[1125.8] intent ratios, the next step is the
+[1128.6] same, no matter what kind of business
+[1130.8] you're in. Because honestly, this is
+[1132.8] where things can get very overwhelming.
+[1140.0] Speaking from experience, it's very easy
+[1142.2] to get paralyzed here. Even after
+[1145.0] clustering, we have an abundance of
+[1147.2] keyword ideas, but finite resources and
+[1150.0] finite time. So, where do we begin?
+[1152.8] Well, I've spent many a night banging my
+[1154.4] head against the keyboard asking myself
+[1156.3] this same question, and I've come out
+[1158.4] the other side with this dead simple,
+[1161.0] but proven framework. We start at the
+[1163.5] bottom of the funnel, and we work
+[1165.3] [music] our way upward. Here's the
+[1167.4] three-step prioritization plan.
+[1170.2] Step one, money pages
+[1172.5] >> [music]
+[1172.6] >> first. Now, these are the pages that
+[1175.0] directly convert. Think product pages,
+[1177.9] service pages, pricing pages, feature
+[1179.7] [music] pages. The keywords behind them
+[1181.8] are almost always transactional or
+[1184.5] commercial. Proposal software for
+[1186.7] agencies, buy espresso beans online,
+[1189.1] cybersecurity assessment services. Now,
+[1192.1] these pages are the foundation your
+[1194.0] entire [music] site is built on. They're
+[1196.0] what pay the bills. Without them, all
+[1198.2] the traffic in the world really doesn't
+[1200.0] matter.
+[1201.0] See, a lot of brands go wrong by
+[1202.5] starting with high-level blog posts
+[1204.8] because they see that they get a lot of
+[1206.6] search volume or maybe they're not very
+[1208.2] competitive, so they write 10
+[1210.1] informational articles and then they
+[1211.8] wonder why nobody's buying. It's because
+[1214.0] they neglected their money pages.
+[1215.7] There's nowhere compelling for the
+[1217.8] traffic to convert.
+[1220.0] Step two is to pick a topical cluster
+[1222.2] and to build it out. So, once your money
+[1224.6] pages exist, you don't scatter your
+[1226.9] content across 10 different topics. You
+[1229.2] pick one cluster that connects to a
+[1231.3] money page and you build the full funnel
+[1233.9] for it. So, let me be crystal clear
+[1236.4] here. In our money page stage, we go
+[1239.2] wide. Oops, I just hit my mic. We build
+[1241.6] a foundation across all topics, but now
+[1245.4] we're narrowing in on one funnel and
+[1248.4] building that up extensively. So, let me
+[1251.0] give you an example. If our money page
+[1253.0] is Counter Culture's subscription page,
+[1255.5] which already ranks for coffee
+[1257.1] subscription at 15,000 searches a month,
+[1259.9] we'd build the funnel from bottom to top
+[1262.5] like this. The money page is obviously
+[1264.7] the subscription page itself. That's
+[1266.6] transactional. That's what converts.
+[1268.7] Someone searching coffee subscription is
+[1271.3] ready to buy. One step up, we'd target
+[1274.0] commercial intent keywords like best
+[1276.4] coffee subscription or coffee
+[1278.5] subscription box. Comparison content
+[1280.9] where someone is weighing their options.
+[1283.3] Now, Counter Culture writes a piece
+[1285.1] showing why their subscription stands
+[1287.4] out and links it back to the
+[1289.2] subscription page. Then, at the top of
+[1291.6] the funnel, we go educational. Counter
+[1294.3] Culture already has a coffee basic
+[1296.6] series covering brewing ratios, brewing
+[1299.6] methods, grind size, tasting notes, and
+[1302.2] single origin coffee. Every piece feeds
+[1305.2] the one below it as well as internally
+[1307.5] links to [music] other related posts
+[1309.7] forming a traffic-generating web-like
+[1312.6] powerhouse [music] we call a topic
+[1315.0] cluster.
+[1316.2] Now step three is to repeat cluster by
+[1319.8] cluster. Finish one before starting the
+[1323.6] next. I know it's tempting. So, one of
+[1325.4] the early ways I learned to do SEO was
+[1327.7] to get all your keywords in one big
+[1330.0] list, sort them by lowest competition
+[1332.8] and highest search volume, and then plug
+[1334.8] away one by one down the list. So, for
+[1338.4] PandaDoc, for example, that might mean
+[1340.4] writing two blog posts on contract
+[1342.9] management, then a comparison page on
+[1345.3] e-signature tools, then you jump to an
+[1347.3] unrelated guide on sales forecasting.
+[1349.9] Now, that can work fine, but what you're
+[1352.4] essentially doing is spreading yourself
+[1354.4] thin across a bunch of topical clusters,
+[1357.4] which could really prolong your ability
+[1360.0] to see results in search. Here's the
+[1362.3] thing, Google doesn't evaluate your page
+[1365.3] in isolation. See, when someone searches
+[1368.2] how to prevent ransomware attacks,
+[1370.4] Google checks whether your site also
+[1372.5] covers things like what is ransomware,
+[1374.8] signs that your network has been
+[1376.4] compromised, ransomware incident
+[1378.6] response checklist. All of those live in
+[1381.5] the same funnel. They're the same person
+[1384.1] at different stages of the same problem.
+[1387.2] So, if your site covers that full
+[1389.0] journey, Google trusts you more on the
+[1392.3] whole subject. Now, this is what SEOs
+[1394.9] call topical authority. The more
+[1397.1] comprehensively you cover a topic
+[1399.0] cluster, the easier it becomes to rank
+[1401.2] for every keyword in that cluster,
+[1404.1] including the very competitive ones. So,
+[1407.4] to review, the money pages come first
+[1409.6] because they're the reason that the
+[1410.8] content exists. They're the reason that
+[1412.2] the whole business exists, really. Then,
+[1414.4] you build out one cluster at a time.
+[1417.0] Okay.
+[1418.9] Now you know what to create, let's talk
+[1421.2] about how to create it. Chapter four,
+[1424.2] creating content that ranks. You've got
+[1427.4] your keywords, your clusters, and a plan
+[1430.5] for which funnel to target first. Now
+[1433.3] you need to create content that actually
+[1435.6] ranks. But before we go pen to paper,
+[1439.0] or hands to keyboard, we need to do some
+[1441.9] groundwork. I usually tackle content
+[1444.2] creation in four phases. The first is
+[1447.2] research. What already exists? What's
+[1450.1] ranking for this keyword? And more
+[1452.0] importantly, what are the competitors
+[1453.8] missing that you could provide to make
+[1455.9] your content as valuable as possible?
+[1458.9] Next, structure. Build an outline that
+[1461.7] matches the intent and covers the topic
+[1464.6] thoroughly.
+[1465.7] Third, we write. We draft content that
+[1468.2] combines real expertise with
+[1469.8] optimization, and lastly, we optimize.
+[1472.9] We refine based on data, not guesswork.
+[1476.1] Let's start with research.
+[1477.8] Now before you write a single word, I
+[1479.3] want you to open the top five results
+[1481.3] for your target keyword. Read them.
+[1483.8] All of them. I know that sounds tedious,
+[1486.6] do it anyway.
+[1487.8] You're looking for four things. Number
+[1490.4] one is what topics do they cover? Those
+[1493.1] are the table stakes. You have to cover
+[1495.4] those, too.
+[1496.6] But secondly, you want to look for what
+[1498.2] they missed, cuz that's going to be your
+[1500.3] opportunity, the gap that nobody's
+[1502.4] filling.
+[1503.4] Thirdly, you want to look at the average
+[1505.3] length. This gives you a benchmark. You
+[1507.5] don't need to match it exactly, but if
+[1510.2] every top result for this keyword is
+[1512.2] 3,000 words, a big ultimate guide, and
+[1515.2] you're writing 500, you're probably not
+[1518.0] being comprehensive enough.
+[1520.0] Also, what unique angles does anyone
+[1522.1] take? This tells you where there's room
+[1524.4] to differentiate. Now, there are ways to
+[1526.9] automate this, but honestly, if I'm
+[1528.7] teaching someone SEO, I recommend you do
+[1531.1] this manually for your first few pieces
+[1532.9] of content just to understand what it is
+[1535.4] you're actually automating. After a
+[1537.2] couple times, you will see just how
+[1539.4] tedious this is, and
+[1541.8] honestly, this was our life doing SEO in
+[1544.4] the 2010s until Surfer came along. Now,
+[1548.0] Surfer's content editor completely
+[1550.4] automates this research. You enter your
+[1552.9] keyword and it analyzes the top ranking
+[1555.4] pages for you with topics they cover,
+[1558.0] which terms appear most often, how
+[1560.2] comprehensive the content needs to be.
+[1562.6] It does in 60 seconds what would
+[1564.5] manually take 20 minutes or more. Once
+[1567.4] your research is done, it's time to
+[1569.4] build an outline before you write. Do
+[1572.2] not skip this step. Trust me, you will
+[1574.4] save yourself so much grief. So, you can
+[1577.2] feed research notes into Claude or
+[1579.4] ChatGPT and ask it to draft an outline
+[1581.7] structure. It usually gives me a solid
+[1584.2] starting point, or you can create a
+[1586.4] search-optimized outline straight from
+[1589.0] Surfer with just a click, saving you
+[1591.7] even more time and effort. All right, so
+[1594.8] let's just get this out of the way now.
+[1597.4] AI can write, like actually write really
+[1601.3] well now. So, I found the most effective
+[1604.0] way to use AI in your content writing
+[1606.2] process is to let it handle the
+[1609.2] structure, the scaffolding, the basic
+[1612.2] definitions, research, and sentence flow
+[1616.0] when things start to feel a little
+[1617.6] clunky. Now, Surfer AI does this really,
+[1620.7] really well because it's already
+[1622.8] optimized against the top ranking pages
+[1625.2] for your keyword. So, you're not
+[1626.9] starting from a blank page. You're
+[1628.8] starting from a search-informed draft.
+[1631.7] But then you add what AI can't because
+[1635.6] in a sea of AI slop, that's what's going
+[1637.8] to stand out. I'm talking about things
+[1639.7] like your experience. [music]
+[1641.4] What actually happened when you try to
+[1643.3] think. Your opinion. What you think is
+[1646.1] overrated, underrated, or just plain
+[1648.5] wrong. Original data. Your results. Your
+[1652.0] experiments. Your case studies or your
+[1654.4] conversations with customers.
+[1656.6] Expert insights. This could be
+[1658.6] interviews, quotes, proprietary
+[1660.6] knowledge. And by the way, these don't
+[1663.0] need to be from you. Like there's
+[1664.7] nothing saying you can't source quotes
+[1667.6] from experts on podcasts or YouTube
+[1670.2] videos or books or scholarly journals.
+[1673.3] Next, specific examples. So, real
+[1676.2] businesses, real numbers, real case
+[1678.7] studies, and real outcomes. [music]
+[1681.2] Now, when it comes to making sure your
+[1682.8] writing is both valuable to humans and
+[1685.5] optimized for robots, the content editor
+[1688.1] gives you a real-time content score from
+[1690.9] zero to 100. It's tracking whether
+[1693.8] you've covered the right topics, used
+[1695.9] the right terms, and hit the right depth
+[1698.6] for your keyword. This includes topical
+[1701.0] coverage for both traditional search and
+[1704.0] AI search. Now, I always aim to beat the
+[1706.8] highest score on the dashboard. From
+[1709.4] what I've seen, and Surfer's own data
+[1711.4] backs this up, pages that clear that
+[1713.9] threshold tend to rank better than pages
+[1716.4] that don't. It turns the vague question
+[1718.8] of is this comprehensive enough into a
+[1721.1] number that you can actually chase. Now,
+[1724.2] I can't overemphasize the role of a
+[1726.6] thorough human touch in SEO content.
+[1729.8] According to Ahrefs study of 14 billion
+[1732.5] web pages, over 96%
+[1735.6] get zero traffic from Google. I'm like,
+[1738.5] 96%?
+[1740.7] Where are all these pages living?
+[1742.7] The point is most content fails, not
+[1745.8] because it's terrible, but because it's
+[1747.5] the same as everything else. The bar
+[1750.4] isn't just good. The bar is at least
+[1753.8] five times better than what already
+[1756.0] exists for this specific search. The
+[1758.8] human-added layer looks different for
+[1760.7] every business. For PandaDoc, it's
+[1763.2] customer stories, workflow screenshots,
+[1765.7] and free downloadable assets. For
+[1768.0] Counter Culture, it's roasting
+[1769.8] expertise, likely a lot of video
+[1772.2] content, which is a great idea for
+[1774.0] differentiation, by the way. Every
+[1775.7] business has unique knowledge locked in
+[1778.1] the heads of their people. And if for
+[1780.7] some reason you don't, then find
+[1783.3] expertise. Interview subject matter
+[1785.6] experts. Find and comb through paper
+[1787.6] books and scholarly journals. Go places
+[1790.2] that AI spun content mills can't or
+[1793.5] won't go to truly differentiate
+[1795.8] yourself. That will be your SEO content
+[1799.0] moat.
+[1800.3] Now that your content exists, let's make
+[1802.8] sure Google can read it.
+[1805.1] Chapter five, on-page SEO.
+[1808.7] Now on-page SEO is the technical stuff
+[1811.1] that you do on each individual page to
+[1813.6] help Google understand what it's about.
+[1816.5] It's time to kind of shift from our
+[1818.4] creative content writing mindset to a
+[1820.8] detail-oriented
+[1822.4] checklist mindset. I'll demonstrate this
+[1824.4] with two real pages from Huntress, their
+[1827.5] ransomware recovery guide and their
+[1829.7] managed EDR product page. One's an
+[1832.9] educational page and the other's a money
+[1835.2] page. Same checklist, different
+[1837.4] execution. The first and most important
+[1840.2] element is your title tag. Include your
+[1842.7] target keyword, keep it under 60
+[1844.7] characters, and make it compelling
+[1846.7] enough to click.
+[1848.2] Huntress's recovery guide has the title
+[1850.6] ransomware recovery guide for
+[1852.3] businesses.
+[1853.0] >> [music]
+[1853.4] >> The keyword is front-loaded and it tells
+[1855.2] you exactly what you're getting. Their
+[1857.4] managed EDR page takes a different
+[1859.5] approach.
+[1860.2] >> [music]
+[1860.5] >> End point detection and response built
+[1862.6] for every business. It's still very
+[1864.7] keyword rich, but also benefit-driven
+[1867.3] because it's not just teaching, it's
+[1869.4] [music] selling.
+[1870.8] Next, your header tags. So, H1 is your
+[1873.6] page title. You should have one per page
+[1875.8] and I usually recommend it exactly
+[1877.6] mirrors the title tag. [music]
+[1879.3] H2s are your main sections and H3s are
+[1882.5] subsections. Use your keywords naturally
+[1885.4] in these. So, Huntress's ransomware
+[1887.9] guide uses H1 for the title, then H2s
+[1890.4] for each major section like what is
+[1892.0] ransomware, first steps after a
+[1893.8] ransomware attack, and building an
+[1895.7] effective ransomware recovery strategy.
+[1898.1] Now, under those H2s, they nest H3s like
+[1901.1] why a ransomware recovery plan is
+[1902.9] non-negotiable. Google and large
+[1905.3] language models for that matter read
+[1907.0] this hierarchy to understand the
+[1908.8] structure [music] and depth of the page.
+[1911.0] And not to mention, it also makes it a
+[1912.6] whole lot easier for human readers to
+[1914.4] skim the content and stay engaged. And I
+[1916.5] mean, that's kind of the whole point,
+[1918.1] right? I mean, at the end of the day, we
+[1919.6] are writing for other human beings.
+[1922.5] Right?
+[1924.7] Right? Next, your URL structure. This
+[1927.4] should be short, descriptive, and
+[1929.8] include the keyword. Huntress uses
+[1932.0] cybersecurity 101/topic/ransomware
+[1938.5] recovery guide for the guide. It's
+[1940.8] clean,
+[1941.6] categorized, keyword rich. For the
+[1944.0] product page, it's
+[1946.2] Short and descriptive, it's all you
+[1947.4] need. Compare either of those to a
+[1949.0] string of random letters and numbers
+[1951.4] that some CMSs have the bad habit of
+[1953.8] outputting when you publish a page,
+[1955.6] which tells Google and the searcher
+[1957.0] absolutely nothing.
+[1959.0] Next, your meta description. Now, this
+[1961.0] is the snippet that appears under your
+[1963.1] title in search results. 150 to 160
+[1966.3] characters. It's not a direct ranking
+[1968.8] factor, but it can affect whether or not
+[1970.8] people click. Huntress's recovery guide
+[1973.3] uses learn how to effectively recover
+[1975.5] from ransomware attacks with our
+[1977.2] comprehensive guide. Understand the
+[1979.3] importance of a ransomware recovery
+[1981.0] strategy and essential steps to minimize
+[1983.3] impact. It's action-oriented, includes
+[1986.2] the keyword, and tells the searcher
+[1988.2] exactly what they'll get. Write it like
+[1990.6] ad copy. Now, we get to one of the most
+[1992.3] important aspects of on-page SEO, and
+[1995.1] that is internal [music] linking. This
+[1998.0] involves adding contextual links inside
+[2000.7] the body copy of your content to other
+[2003.4] relevant pages.
+[2005.1] Remember those content clusters we
+[2006.4] talked about? Internal links are how you
+[2008.9] connect them. Huntress's ransomware
+[2011.0] guide links to their ransomware
+[2012.6] handbook, a blog post about Cowa Locker
+[2015.4] ransomware, their cybersecurity
+[2017.6] compliance solutions page, their managed
+[2019.7] EDR product page, and their security
+[2022.4] awareness training page. Every piece of
+[2024.5] content links back to related content
+[2027.0] and to the money pages. This is how
+[2029.1] Google discovers your content and
+[2031.2] understands how your pages relate to
+[2033.5] each other.
+[2034.6] Now, Surfer's content editor has an auto
+[2036.5] internal links feature that handles this
+[2038.6] for you. It scans your site and it
+[2040.6] inserts the right internal links
+[2042.3] automatically. I beg you, do not skip
+[2046.0] this step. It can be super tempting to
+[2048.8] just publish the page and get it out
+[2050.9] there and then move on to the next
+[2052.8] topic. But, internal linking has one of
+[2055.2] the best effort-to-value ratios of any
+[2058.8] SEO tactic.
+[2060.5] Finally, we have image optimization.
+[2063.5] Nothing crazy here. Descriptive file
+[2065.2] names, alt text that describes what the
+[2067.5] image shows, and compressed file sizes.
+[2070.2] I really like the WebP format for this.
+[2073.0] Huntress's managed EDR page uses alt
+[2075.5] text like malicious process behavior and
+[2078.2] ransomware canaries. Those are
+[2081.0] decent alt tags, but I'd be a bit more
+[2083.8] specific. Like you're describing the
+[2085.7] image to a person who can't see it
+[2087.5] because after all, people who use screen
+[2089.9] readers, they depend on these alt tags.
+[2092.7] Their ransomware guide, on the other
+[2094.2] hand, repeats glitch effect for most
+[2096.6] images. A missed opportunity. This goes
+[2099.1] to show that even well-optimized sites
+[2101.7] leave SEO on the table sometimes. Every
+[2104.1] image is an opportunity to tell Google
+[2106.4] what your page is about and to show up
+[2109.4] in image search. So far, everything
+[2112.0] we've covered is within your control.
+[2114.2] Your keywords, your content, your
+[2116.1] on-page optimization.
+[2118.1] The next part isn't. And that's what
+[2120.6] makes it hard.
+[2122.2] Chapter six,
+[2123.6] link building. Backlinks are links from
+[2126.4] other websites to yours. Think of them
+[2128.6] as votes of confidence. When a reputable
+[2131.2] site links to your content, Google sees
+[2133.8] that as a signal that your content is
+[2135.8] trustworthy and valuable.
+[2138.2] Now, not all links are created equal. A
+[2140.4] link from a major industry publication
+[2142.3] carries far more weight than a link from
+[2144.3] a random web directory. Now, link
+[2146.4] building is the hardest part of SEO,
+[2149.0] full stop. It's time-consuming, it often
+[2151.8] feels like cold outreach into the void,
+[2154.3] and there are really no shortcuts that
+[2156.4] don't eventually get you penalized. I
+[2158.2] know some people may clown me for this,
+[2159.8] but uh I'm a firm believer that if you
+[2162.0] create genuinely great content, content
+[2164.2] with original data, unique insights, or
+[2166.3] practical tools, links come more
+[2168.8] naturally than you'd think. Now, I'm not
+[2170.5] against outreach or anything like that.
+[2172.6] I'm actually a big fan of that. I'm just
+[2174.3] saying in my experience building
+[2176.2] websites and working with clients, the
+[2178.0] best links have come from simply
+[2180.4] creating something worth linking to.
+[2182.9] But, I'm not just going to leave you
+[2184.2] with that platitude. Here are some
+[2186.2] practical ways to build quality links to
+[2188.9] your site.
+[2190.0] Tactic one is to be the source. This
+[2193.0] means creating original data, original
+[2195.2] analysis, or original resources that
+[2197.7] journalists and bloggers will cite.
+[2200.5] Counter Culture's pour-over brew guide
+[2202.4] is linked to by WikiHow, Gear Patrol,
+[2205.7] Breville, and dozens of coffee blogs
+[2208.5] because, frankly, it's the most thorough
+[2210.6] guide on the topic. Huntress's blog
+[2212.8] posts on ransomware and data breaches
+[2214.7] get cited by Google Cloud's threat
+[2216.8] intelligence team and referenced on
+[2219.3] Wikipedia. Every business is sitting on
+[2221.5] knowledge that other people want to
+[2223.2] reference. Most people just never
+[2225.3] unearth it or publish it. Tactic two are
+[2228.3] journalist query platforms. So, here's
+[2231.0] what I want you to do. Sign up for
+[2233.1] Source of Sources. It's free. It's
+[2236.0] created by the original founder of HARO,
+[2238.4] Help A Reporter Out, if any SEOs
+[2240.3] remember that. Anyway, journalists post
+[2242.8] queries when they need experts sources
+[2245.2] for articles. You respond with quotes
+[2247.7] and insights, and when they publish, you
+[2250.1] get a link. This is the most accessible
+[2253.0] link building tactic for beginners.
+[2255.1] You're providing genuine expertise to
+[2257.2] journalists who need sources. Takes
+[2259.6] maybe 15 minutes a day to monitor. Now,
+[2261.9] I will say this, it is a numbers game.
+[2264.1] You might submit 100 inquiries or 100
+[2267.1] requests for a link or 100 quotes and
+[2269.8] only get one out of those. So,
+[2272.7] keep at it and eventually you will get a
+[2275.5] hit.
+[2276.5] Tactic number three is to create
+[2278.0] linkable assets.
+[2279.9] Free tools, calculators, templates,
+[2282.6] comprehensive guides, things that become
+[2284.8] reference material for your industry.
+[2287.2] Now, if your content is the definitive
+[2289.1] resource on a topic, people link to it
+[2291.5] because it makes their content better.
+[2293.7] And thanks to tools like Claude Code and
+[2296.0] Codex, it's never been easier for
+[2297.8] non-technical marketers like me to vibe
+[2300.8] code real, valuable browser-based tools.
+[2304.1] For a recent Surfer video, I created a
+[2306.1] fictional company called StockPath and
+[2308.8] vibe coded an inventory calculator using
+[2311.7] Claude Code. It took me 10 minutes and I
+[2314.8] have nearly zero coding experience. But,
+[2317.8] tools like these are massive backlink
+[2320.4] magnets. Look at Counter Culture. They
+[2322.8] already rank number one for pour-over
+[2325.1] coffee ratio and cold brew ratio with
+[2328.3] blog guides. But, coffee-to-water ratio
+[2331.6] calculator gets 500 searches a month at
+[2335.1] a keyword difficulty of eight. I mean, a
+[2337.8] simple interactive calculator could
+[2339.9] capture that traffic and earn links from
+[2342.6] every coffee blog that currently
+[2344.4] references their ratio guides. Counter
+[2346.8] Culture,
+[2348.5] you know where to find me. Actually, no.
+[2350.4] Don't find me. I'm busy enough. If
+[2352.5] you're just starting out, I don't want
+[2354.6] you to obsess over link building yet. I
+[2357.6] want you to focus on creating 10 to 15
+[2360.4] great pieces of content first, then
+[2363.2] start with tactic two, journalist
+[2365.8] queries, because um it's free and you
+[2368.4] can do it in 15 minutes a day.
+[2370.8] Now, links will compound over time. Your
+[2373.4] job right now is to build something
+[2375.8] worth linking to. Chapter seven,
+[2378.6] technical SEO. Now, technical SEO sounds
+[2382.0] intimidating and it can be in some
+[2384.9] cases. For large enterprise sites, it
+[2387.2] can genuinely become a mess. But, if
+[2390.2] you're running a small to medium
+[2391.8] business on Webflow or WordPress or
+[2394.7] Shopify or even a custom CMS, you're
+[2397.5] probably 90% of the way there already.
+[2401.0] Now, I could give you a long list of all
+[2404.2] the technical things that you need to
+[2406.1] do, but I'm just going to save both of
+[2407.8] us a lot of time. I want you to download
+[2409.9] Screaming Frog SEO Spider. It's free for
+[2413.3] up to 500 URLs. You point it at your
+[2416.4] site, it crawls every page, and it hands
+[2418.8] you a prioritized list of technical
+[2421.2] issues, broken links, missing title
+[2423.8] tags, duplicate content, redirect
+[2426.4] chains, images without alt text. Instead
+[2429.2] of manually checking each page,
+[2430.9] Screaming Frog does the audit for you in
+[2432.9] minutes, tells you what to fix, and how
+[2435.6] to fix it. One more thing, if you have a
+[2437.7] physical location, like a store and
+[2440.0] office, a restaurant, there's a whole
+[2442.0] extra dimension called local SEO.
+[2445.0] That's a huge topic that I can't get
+[2447.8] into in this video, but I will say this,
+[2450.3] if that's you, the most important thing
+[2452.1] that you can do is claim your Google
+[2453.9] Business Profile, fill out every field,
+[2456.6] and get as many reviews as possible, as
+[2459.0] well as respond to every review. That
+[2461.4] alone can put you in the map results
+[2463.4] when people search your category near
+[2465.8] me. Maybe an idea for a future video.
+[2468.4] The bottom line is if you're just
+[2470.0] getting started, you probably don't need
+[2472.0] to go down a technical SEO rabbit hole.
+[2474.8] The technical stuff definitely matters,
+[2477.0] but it's not what's holding most
+[2479.4] beginners back. What's holding them back
+[2481.8] is they simply haven't published
+[2483.5] anything yet. Okay, everything I've
+[2485.4] taught you so far, that's SEO as it's
+[2487.9] existed for 20 years. What I'm about to
+[2490.6] show you is what's changed.
+[2493.1] Chapter 6, AI search, the new frontier.
+[2497.2] Google alone processes over 5 trillion
+[2500.1] searches a year, but there's a second
+[2502.4] search engine now.
+[2504.0] And no, I'm sorry, Bing.
+[2507.3] It's not you.
+[2509.7] I'm sorry, man.
+[2511.9] I'm sorry, Bing.
+[2513.8] Actually, there are several new search
+[2516.8] engines,
+[2517.9] and none of them are Bing. ChatGPT,
+[2520.1] Gemini, Perplexity, Copilot, Claude,
+[2522.3] Grok, Google AI mode, and who knows
+[2525.8] whatever else is coming next. Maybe Bing
+[2527.6] will release an AI and then I'll eat my
+[2529.2] words. So, as I was editing, I
+[2531.1] remembered that technically Copilot is
+[2533.8] owned by Microsoft, which is also part
+[2536.7] of Bing. But the fact that I didn't even
+[2539.2] remember that tells you everything you
+[2540.6] need to know about Bing's position in
+[2542.2] the marketplace.
+[2543.8] Seriously, Bing, I'm sorry. I was
+[2546.0] rooting for you, man. People are asking
+[2547.8] AI assistants for recommendations, like
+[2550.0] what's the best CRM for small businesses
+[2552.5] or recommend a project management tool.
+[2554.6] What's the best way to learn SEO? And
+[2557.4] these AI assistants are answering.
+[2559.4] They're having a conversation. They're
+[2561.0] recommending specific brands and
+[2562.9] products and websites.
+[2564.4] >> [music]
+[2564.5] >> And if your business isn't showing up in
+[2565.9] those answers, you're invisible in an
+[2568.2] explosive new discovery channel. Watch
+[2570.7] this. I'll ask ChatGPT, what's the best
+[2573.5] proposal software for agencies? There's
+[2576.2] PandaDoc. Best specialty coffee beans?
+[2579.5] There's Counter Culture. What companies
+[2581.5] can help me protect my network from
+[2583.0] ransomware?
+[2584.0] >> [music]
+[2584.1] >> There's Huntress. Pause this video and
+[2586.5] try this yourself. Open a fresh ChatGPT
+[2589.7] window and ask a question your target
+[2592.1] audience might ask during their buying
+[2594.0] journey. Something that's likely to
+[2595.8] trigger a brand name, and make sure
+[2597.8] you're in an incognito browser, cuz
+[2599.8] ChatGPT can be a little sneaky about
+[2602.6] recognizing your preferences and feeding
+[2604.3] you what it thinks you want to hear.
+[2605.7] Now, whatever you see there, that is
+[2607.8] your AI competition. Now, as you've
+[2609.8] likely experienced in your personal
+[2611.4] life, AI assistants don't present
+[2613.6] information like Google, like a
+[2615.7] hierarchical buffet of choices. Just
+[2618.7] about all AI assistants are structured
+[2620.9] to be more conversational. They
+[2623.2] synthesize information from across the
+[2624.9] web, and they generate an answer. They
+[2627.2] cite sources, but they choose which
+[2629.4] sources to cite based on authority,
+[2631.8] >> [music]
+[2631.9] >> relevance, and how clearly your content
+[2634.3] answers the question. Now, here's the
+[2636.3] good news. The same things that make you
+[2638.4] rank well in Google, authoritative
+[2640.4] content, clear structure, schema markup,
+[2643.5] being cited by other sites, also help
+[2646.1] your AI visibility. Good SEO [music]
+[2648.8] is the foundation for both. Now, here's
+[2651.2] a problem most people don't realize they
+[2653.0] have. Google Search Console cannot see
+[2655.9] traffic from ChatGPT or [music]
+[2658.2] Perplexity. If someone finds your site
+[2660.7] through an AI assistant, Search Console
+[2663.0] doesn't register the visit. And frankly,
+[2665.4] right now, nobody [music] has access to
+[2667.4] what people are actually typing into AI
+[2669.6] assistants. That data lives inside
+[2671.8] OpenAI and Perplexity, and they're
+[2673.5] certainly not sharing it. So, you can't
+[2676.0] really track AI the same way you would
+[2678.8] track Google searches. What you can do
+[2681.7] is monitor whether your brand shows up
+[2684.9] when those AI assistants answer
+[2686.8] questions in your space. Surfer's AI
+[2689.5] tracker does this. It runs queries
+[2692.0] across ChatGPT, Gemini, and Perplexity,
+[2695.3] and tracks which brands get recommended,
+[2697.9] how that shifts over time, and where
+[2700.1] your competitors are showing up and
+[2702.0] you're not. It won't tell you how many
+[2704.0] people found you through AI, but it will
+[2706.3] tell you whether you're visible in those
+[2708.2] channels at all. So, what can you
+[2710.4] actually do to show up in AI search? If
+[2714.3] you've been paying attention, you might
+[2715.9] already see where this is going. First,
+[2718.1] create comprehensive authoritative
+[2720.7] content with clear subheadings and
+[2723.1] direct answers to specific questions.
+[2725.6] Large language models pull from content
+[2727.8] they can parse easily, and that's
+[2729.6] exactly what we built in chapter four.
+[2732.0] Well-structured content with real
+[2734.0] expertise isn't just good for Google,
+[2736.4] it's what AI assistants site. Surfer's
+[2738.6] Content Editor now includes an AI search
+[2741.2] score alongside your regular content
+[2743.7] score, so you can see whether your
+[2745.5] content has the depth and structure that
+[2748.0] AI assistants look for when deciding
+[2750.5] what to site. Next, build topical
+[2753.0] authority through clusters. When your
+[2755.4] site covers a topic from every angle,
+[2758.2] the definition, the how-to, the
+[2759.9] comparison, the deep dive, AI models are
+[2762.4] more likely to recognize your brand as
+[2764.9] an authority on the subject. That's the
+[2767.2] cluster strategy from chapter three.
+[2769.9] Third, earn citations from other
+[2772.2] authoritative sources. AI models weight
+[2775.2] sources that other trusted sites
+[2777.4] reference. Every backlink from a
+[2779.5] reputable site signals to AI systems
+[2782.3] that your content is worth citing. AI
+[2785.2] assistants especially favor best-of
+[2788.0] roundup articles, so getting your brand
+[2790.2] placed in those or better yet, writing
+[2792.3] them yourself, increases your chances of
+[2794.8] getting surfaced in AI queries. Here's
+[2797.6] how to find those opportunities. Surfer
+[2800.0] has a mention gap report that shows you
+[2802.3] which queries your competitors get cited
+[2804.5] in, but you don't. Sort by highest
+[2806.9] mentions, filter for the gaps, and
+[2809.3] there's your outreach list. The specific
+[2811.5] queries and articles where you need to
+[2813.8] earn visibility. Combine that with the
+[2816.4] outreach basics from chapter six, and
+[2818.8] you've got a prioritized list of
+[2820.5] citations to go earn. Check your AI
+[2822.9] visibility regularly, manually or with a
+[2825.7] tool like Surfer's AI tracker. AI
+[2828.6] recommendations shift dramatically over
+[2830.9] time. The brands that track it will
+[2833.0] adapt. The ones that don't will wonder
+[2835.5] why their competitors keep showing up
+[2837.4] and they don't. If you haven't caught on
+[2839.7] yet, all of these things are basically
+[2842.0] just doing good SEO. AI search
+[2844.6] optimization isn't a separate
+[2846.6] discipline. It's what happens when you
+[2848.2] do the fundamentals well and pay
+[2850.5] attention to where the channels are
+[2852.3] heading.
+[2853.4] Okay. So, you just sat through a lot of
+[2857.6] SEO strategy. That alone puts you ahead
+[2860.3] of the people who skimmed a blog post
+[2862.3] and called it a day. But knowing isn't
+[2864.9] the same as doing. So, let's turn this
+[2867.4] into action. This is going to be a
+[2869.5] rapid-fire 30-day plan. Here we go. Week
+[2873.0] one, foundation. Set up Google Search
+[2875.1] Console. It's free and it's essential.
+[2877.5] Set up Surfer or choose your tools and
+[2879.8] do some keyword research. Find 10 to 15
+[2882.2] target keywords using the keyword sweet
+[2884.2] spot framework. Analyze search intent
+[2886.8] for your top five keywords. Use the
+[2888.9] 30-second intent test. Identify your
+[2891.7] money pages. Which pages on your site
+[2893.9] directly convert visitors into
+[2895.5] customers? Do they exist yet? Week two,
+[2898.8] your most important money page. Write
+[2901.3] and publish your single most important
+[2903.2] money page or optimize an existing one.
+[2905.5] Follow the content creation blueprint we
+[2907.5] talked about in this video. Research,
+[2909.6] structure, write, and optimize. Apply
+[2912.3] the on-page checklist. Title, meta,
+[2915.1] headers, internal links, and images.
+[2917.4] This is the page that converts.
+[2919.5] Everything else you build will link back
+[2922.0] to this page. Additional money pages are
+[2924.4] an ongoing priority, not a one-week
+[2927.2] sprint. Week three, your first funnel.
+[2930.9] Pick one topical cluster connected to
+[2933.0] your money page. Publish a mid-funnel or
+[2935.4] top-of-funnel piece that supports it.
+[2937.5] Internally link it to your money page
+[2939.4] and other related pages. If you already
+[2941.7] have content on your site, don't just
+[2943.4] create new pages. Sometimes updating a
+[2946.0] page that's already ranking on page two
+[2947.8] or three is faster than writing it from
+[2949.9] scratch. Now we're in week four, promote
+[2953.4] and monitor. Start responding to
+[2955.3] journalist queries on source-of-sources
+[2957.5] or featured.com, 15 minutes a day. Check
+[2960.8] your AI visibility, either manually or
+[2963.2] with Surfer's AI tracker. Review Google
+[2965.9] Search Console for early signals. Here's
+[2968.1] what you're looking for. Impressions
+[2969.9] rising, even if clicks aren't yet. New
+[2972.3] keywords appearing. Position trending
+[2974.6] from page five to page three, say. Next,
+[2977.7] plan your next cluster, not your next
+[2981.2] random topic. Remember, SEO is a long
+[2984.0] game. You probably won't see results in
+[2986.4] 30 days, but after 30 days, you'll have
+[2989.5] the foundation, the right keywords,
+[2991.9] optimized content, and a system for
+[2994.0] creating more. That's further than 95%
+[2997.0] of businesses just spraying and praying
+[2999.5] with AI slop content ever get. So, that
+[3003.0] is SEO in the AI era.
+[3005.9] Find what people search for, create the
+[3007.8] best content for that search, earn
+[3010.3] trust.
+[3011.6] The fundamentals haven't changed in 20
+[3013.4] years. What's changed is how the same
+[3016.2] work now makes you visible in Google, in
+[3019.0] AI overviews, in ChatGPT, and in
+[3021.9] perplexity.
+[3023.2] I said it at the beginning, and I'll say
+[3024.6] it again. SEO is not competing with AI
+[3027.4] search. It's the foundation AI search is
+[3030.5] built on. If this was useful, subscribe.
+[3033.6] And if you want to try Surfer, the link
+[3035.5] is in the description. You can start
+[3037.4] with the free keyword Surfer extension
+[3039.7] and go from there.
+[3041.2] Thanks for watching, and happy ranking.

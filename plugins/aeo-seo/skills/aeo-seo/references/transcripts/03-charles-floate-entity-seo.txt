@@ -1,0 +1,759 @@
+[0.0] I've actually known you for coming up to
+[1.7] 12 years at this point and your business
+[3.3] has grown by an unbelievable degree.
+[6.5] Right. So it's all it's al also almost
+[9.3] all powered by SEO or search engine
+[11.7] based lead generation which has allowed
+[14.0] the profitability and scalability of
+[15.5] their operations to exceed almost
+[17.6] everyone's expectations to be honest.
+[19.9] Right. And when we first kind of spoke,
+[21.7] you were one of the uh least technical
+[24.6] guys I know. And now you're developing
+[27.0] your own Python scripts and all sorts of
+[29.4] mental stuff with your own team and
+[30.6] things, right? Um and you're also one of
+[32.6] the first people to hire me for SEO
+[34.3] consultancy when I was 16. And I think
+[35.9] you were probably the most successful
+[37.8] client I've ever worked with in terms of
+[39.2] consultancy. I put that down mostly to
+[41.2] you listening, testing, and implementing
+[43.8] everything most people have ever told
+[46.0] you. Um, and the these days you're the
+[48.8] owner of multiple SEO businesses. You
+[51.0] oversee campaigns across the search
+[53.0] industry when it comes to PPC and SEO.
+[55.2] You do large acquisitions and
+[56.3] partnerships with sites and companies.
+[58.2] You own a thoroughbred horse racing
+[60.4] company. Um, you've built an office in
+[62.4] the UK with some of the smartest and
+[63.8] most talented people in the industry.
+[66.0] And you're now finally doing interviews
+[68.7] and stuff. So, without with that kind of
+[70.8] an introduction, Mr. James Douly,
+[73.0] everybody,
+[74.5] are you doing all right?
+[76.3] I'd like to I'd like to start off with
+[77.8] as well, mate. And um I wanted to make
+[80.2] certain that you was one of the first to
+[82.2] interview me because you fasttracked
+[85.4] when you were 16 years old and I came
+[87.4] and hired you as a consultant. We was no
+[90.6] you and you'd openly say we was complete
+[92.6] and utter noviceses. The only thing we
+[94.3] knew is was keyword density and getting
+[96.6] your keywords in the title. That was
+[98.1] pretty much it. I didn't even know what
+[99.0] a backlink was. Um so when you came in
+[102.2] to train the team up it was like eye
+[105.0] opening um you fast scratched us at
+[107.6] least five or six years um which then
+[110.6] allowed us to make money very very
+[112.4] quickly and then we obviously just
+[114.2] snowballed from there. So we was able
+[115.7] then to invest into products into a
+[119.5] testing team. I think that's the biggest
+[121.2] growth why we've had the biggest growth
+[123.1] is that we've got a large testing team.
+[125.0] We've got a massive R&D development team
+[127.9] um that's just breaking the SER and
+[129.8] seeing what works and what doesn't work.
+[131.3] Doing a lot of myth busting um because
+[133.7] there's so many things out there that
+[135.1] people say work and then we'll test it
+[137.8] and it doesn't. And then there's so many
+[139.0] things that people say like Google might
+[140.8] come out with something saying links
+[141.9] don't work and then you test it you're
+[143.1] like yeah they do. So it's um a massive
+[146.7] hats off to you. Um like you said at 16
+[149.7] years old you came in and you was you've
+[151.7] always been two three steps. Everyone I
+[153.6] always speak to, I always say Charles is
+[155.4] always two or three steps ahead. Um the
+[158.0] photographic memory that you do when
+[159.4] you're reading certain things is just
+[160.9] phenomenal. So I'd like to say first and
+[163.0] foremost a massive thank you to yourself
+[165.5] before we get started of my journey and
+[167.8] stuff like that because you certainly
+[170.2] was one that helped us fast track to
+[172.2] where we are today.
+[173.8] Well, I really appreciate that, mate.
+[175.0] And I and that's exactly one of the
+[176.3] reasons why I think I have you on here
+[178.6] is because um and and and as much
+[182.1] consideration and thanks I give you to
+[184.0] uh for saying that all about me. I think
+[185.9] that the fact that you listened to not
+[188.1] only me, right, there's so many people
+[189.6] in the industry that I think that have
+[190.6] helped you as well and and I'm good
+[191.8] friends with all of them as well. Um and
+[194.7] I I think that there's so many people
+[196.6] out there that just absorb information
+[198.9] and then don't do anything with it and
+[200.5] don't utilize it. and you're one of the
+[201.9] people that actually you absorb all that
+[203.7] information and it gives you all of
+[205.1] these ideas and testing scenarios and
+[206.8] things where where where that creates
+[209.1] this this like you said this ability to
+[210.8] just kind of break this up and know
+[212.1] exactly what's working at all times and
+[214.2] I think that's amazing. So so before we
+[215.8] kind of get on to the actual SEO kind of
+[217.5] side of things I want to ask you because
+[219.4] I don't think anybody really knows what
+[221.4] is your background before you got into
+[223.6] SEO and and kind of got into this whole
+[225.4] digital landscape. So, prior to SEO, I
+[228.9] was going to be trained up to be um like
+[231.8] a project manager, quantity surveyor
+[233.7] type role. Um I ended up meeting a good
+[236.6] uh a very good business partner of mine
+[238.6] now and a good friend of mine to this
+[239.8] day. You know quite well, Dave Snell. Um
+[242.3] we I joined him at Soft Services. And
+[244.6] then it was going to be building sports
+[247.6] pitches, football pitches, tennis
+[249.4] courts, playgrounds, anything fitness
+[252.2] and sport related and activity related
+[254.3] into the UK. was going to be building
+[256.5] those projects and we still it's still
+[258.9] we've grown that business now from half
+[261.2] a million to eight million a year. Um so
+[263.8] and that's massively just been grown
+[265.6] grown by SEO and organic kind of reach.
+[269.3] Um so that's that's where it all started
+[272.4] and from there then when I first started
+[274.2] to services it was like how do we
+[276.1] generate more inquiries? I'm not ringing
+[279.2] cold calling people. I need inbounded
+[281.4] inquiries. Um I quickly started to
+[284.4] realize that the lifeblood of any
+[285.8] successful business is um a s like a
+[289.3] consistent flow of quality inbounded
+[291.3] inquiries. And when I knew that, I
+[294.0] realized what I needed. I quickly
+[296.2] realized this is what every business
+[298.4] needs in the service-based home
+[300.2] improvement. Whether the roofing,
+[302.2] cladding, windows, carpet cleaning, it
+[304.9] doesn't matter what industry it is.
+[306.8] Every business need a consistent floor
+[308.5] quality inquiries and we started to
+[311.0] build it out for our own business. And
+[312.8] then we started to do what we call like
+[314.5] shouldering niches or neighboring niches
+[316.4] like fencing, flood lighting, grow
+[319.0] landscaping,
+[320.6] hard landscaping, roadways, it almost
+[323.6] everything that we thought if we got
+[325.0] them more inquiries, would we win more
+[326.8] work? And then it just snowballed from
+[328.8] there. So my background generally was a
+[330.9] project manager and I still use a lot of
+[334.0] those traits today. Like I've said this
+[336.6] a few times in masterminds. If you're
+[339.4] building an extension on your house,
+[341.4] would you build that yourself? No. You'd
+[344.2] get a brick layer to come and do the
+[345.8] wall. You'd get um a grown to come and
+[347.8] put the foundations in. You'd get a
+[349.0] joiner to come and do the doors. You get
+[350.9] a plumber to come and do your shower
+[352.2] room or your bathroom. You employ the
+[355.0] right people for the job. And that's the
+[357.9] same with SEO. Like you don't need to be
+[359.7] a jack of all trades. You just need to
+[361.4] know who's the best in their field and
+[363.9] then utilize them for doing your
+[366.6] extension on your website. And and
+[369.0] that's kind of the role that we've
+[370.2] always taken. We've always tried to
+[371.7] employ the best people in the world in
+[374.8] their lane. I wouldn't then go and speak
+[376.9] to someone who's very good at content
+[379.2] about backlinks. someone wants to speak
+[380.5] to someone who's good at backlinks about
+[381.7] content like and that's kind of how
+[383.5] we've managed to grow it and grow it
+[385.2] very successfully over the years
+[386.6] coming coming from the whole kind of
+[388.3] construction oriented world and stuff.
+[390.5] Um when you were first got introduced to
+[393.8] SEO, what did you see in the SEO
+[397.0] industry? I know you talked a lot about
+[398.7] the lead generation side of things as
+[400.1] well, but what did you see in the SEO
+[402.7] industry? because a lot of people
+[404.1] probably were aware of SEO 10 even 15
+[407.2] years ago but they didn't really go and
+[410.1] put their entire you know life uh into
+[413.4] it right in in to the degree you did at
+[415.8] least and what did you what do you think
+[417.4] you saw in the industry that other
+[418.9] people didn't see
+[420.6] so there was a lot of people that was
+[423.0] very technical and like I said I wasn't
+[425.1] a technical kind of guy I'm still not
+[427.7] really a technical guy I employ people
+[429.2] that are good at Python I employ people
+[430.9] that are good at building sites and
+[432.5] stuff like that. But the main thing that
+[435.4] I seen was there were so many
+[436.9] introverts. There were so many people
+[438.6] that would geek out in a corner on the
+[440.9] computer that couldn't talk to
+[442.3] physically couldn't hold a conversation
+[443.8] like this and talk to people. So if I
+[445.8] could employ them and get them to do the
+[447.8] hard work, it was one of them where it
+[449.9] was like there's a classic saying of
+[451.7] hard work beats talent when talent
+[453.4] doesn't work hard. And it's not
+[455.4] sometimes that they don't work hard.
+[457.0] It's the fact that they don't want to
+[458.5] put themselves out there. So we just
+[461.5] needed to try to find the best brick
+[463.6] layer to build our wall, the best
+[465.1] plumber to do our shower room and stuff
+[467.3] like that. And people wasn't like it was
+[470.4] the introverts were just trying to stay
+[472.5] solely into affiliate because they
+[473.8] didn't want to speak to clients where I
+[475.4] love speaking to customers and clients.
+[477.4] So for me it was like wait a minute not
+[479.2] many people are doing the lead genen
+[480.3] industry because people don't like
+[481.7] dealing with clients because they say oh
+[484.1] they're a nightmare. They're a nightmare
+[486.3] when they don't know what you're doing.
+[487.6] But if you're giving them a return on
+[489.0] investment, they really like you. It's a
+[491.7] nice conversation to have with your
+[493.2] clients. And this is where we always
+[494.9] stayed away from SEO doing SEO client
+[498.9] work. And it was more we'll build the
+[501.0] site. We'll own the site. I'm going to
+[503.0] have the color to be a green button or
+[504.6] an orange button because I know that
+[505.8] converts the best using hot jar and
+[507.6] conversion rate. If you want a red
+[510.0] button, it doesn't matter. It's my site.
+[511.6] I know this converts better. This is
+[513.1] what's happening. Oh, I don't like these
+[515.0] words that you've used. No, these words
+[516.5] are specifically used on the page to
+[518.2] rank. So, you can't you don't have the
+[520.1] client dictating and the tail wagging
+[522.5] the dog. We're in full control of doing
+[525.4] what we're good at. We generate them the
+[527.8] leads that they're good at what they're
+[529.4] at, which is whatever it is, roofing and
+[531.7] going installing roofs. They make the
+[533.8] money, we get to cut the money, we're
+[535.6] both in a happy relationship. And that's
+[537.6] kind of um how it grew. But where you
+[540.2] saying, what did I see? I seen that too
+[543.6] many people stayed in the lane and
+[545.0] didn't do diversity. So they if if
+[547.2] someone was good at links, they just
+[549.0] didn't the content weren't very good,
+[550.9] but they did loads and loads and loads
+[552.3] of links. If someone was good at
+[554.2] content, they said links don't work. And
+[556.0] it was like what what where's all this
+[558.2] kind of it doesn't it don't have to be
+[559.9] content or links. Do them both and do
+[562.1] them both well and have that diversity
+[564.3] and holistic SEO approach to do
+[567.0] everything right. try and rank your
+[568.8] images, try and rank your videos, try
+[571.0] and grow your social med media following
+[573.5] and just be just be like like a real
+[575.3] business basically is where but everyone
+[577.8] seemed to want to do a hack or a
+[579.8] shortcut. And we was like, "Hey, we want
+[582.9] to make certain that when we're building
+[584.1] these sites, we're treating as a real
+[585.4] business, do it properly, do it for
+[587.7] long-term gains, not for short-term
+[589.6] gains." And yeah, it's it's stamp it's
+[593.3] put us in goodstead. So you talked a
+[595.2] little bit there about some of the
+[597.0] ranking factors that you kind of uh that
+[599.9] you have utilized and also been testing
+[602.1] and stuff. Um what do you think are some
+[605.3] of the or the top ranking signals right
+[608.2] now in terms of Google's algorithm as
+[610.6] well as some of the maybe signals that
+[612.8] the majority of people overlook or don't
+[615.4] even potentially know about.
+[618.1] So it there's so many different nuances.
+[620.5] I mean you you I'm going to repeat some
+[622.9] of the things that you say because I've
+[624.3] obviously I've been trained up by
+[625.6] yourself as well but there is so many
+[627.7] different nuances from niche to niche
+[629.3] and industry to industry. So some people
+[633.0] um don't believe let's say in EAT right
+[635.8] but EAT is very important in the finance
+[637.7] sector. If you if you don't have author
+[640.4] transparency who's behind the article
+[642.7] you're going to get a manual action
+[643.9] penalty. So making certain in the
+[646.2] finance industry you've got the author
+[648.5] that is who's written the article who's
+[650.8] behind the website you've got a
+[652.6] telephone number you've got an email
+[653.9] address and setting those kind of things
+[655.4] up there like I would say the I just
+[658.1] pull out on the technical technically
+[660.1] build a site that converts from a CRO
+[662.9] perspective that your silo structure is
+[665.2] good that it loads fast that you're
+[667.8] ticking all the boxes getting all the
+[669.4] foundations right then when you're
+[671.4] writing content um some people use let's
+[673.8] say market moves, surfer, surfer SEO or
+[676.8] phrase or pop um whatever it is that you
+[680.0] want to use. Write good quality content.
+[682.1] Don't obsess over specifically over word
+[685.0] count. It should be as short as
+[687.7] possible, but as long as necessary. So
+[690.5] try and get all the secondary kind of
+[692.3] H2s and questions on the page that it
+[694.2] needs to be. Then cover the topic in its
+[696.9] entirety. How many different articles
+[698.3] can you write about that topic? And then
+[700.4] links. And then just make certain you're
+[702.0] getting relevant, trusted, um, powerful
+[705.8] links going through to your site. And
+[708.5] that that you'll pe the only people
+[711.3] really who start to start getting hit a
+[713.9] lot is they cheap out on the content.
+[715.8] They cheap out on the links. They don't
+[717.8] cover the topic in its entirety. The
+[720.2] website isn't like trusted within
+[722.5] Google, let's say, for eat signals in
+[724.0] certain industries. And and it's just
+[726.6] the basics. The people know what to do.
+[728.7] They just try and do shortcuts. That's
+[730.8] the There's no like where's your
+[732.4] knowledge bomb? There isn't a knowledge
+[733.8] bomb. Just do everything right. Do
+[735.5] everything well and you'll win long
+[737.8] term.
+[739.5] Yeah. So, so from using all of those
+[742.1] kind of tactics and using a quality
+[744.5] holistic approach and what have as a
+[747.0] result of SEO been some of your most
+[749.5] successful ventures?
+[752.8] We do well in the eye gaming industry.
+[754.7] Um, so like casino, slots, bingo,
+[757.5] betting, stuff like that. We do well in
+[760.2] the finance industry. Um, we own a large
+[763.3] call. I don't know if many people know
+[764.8] about this, but we took finance on to
+[767.4] another level with regards to at one
+[770.1] point we was generating 650 leads every
+[772.7] single day um in one or two industries
+[775.2] and our clients couldn't deal with the
+[776.8] volume. So, we took that in-house where
+[779.0] we we set up our own call center in
+[780.8] Manchester where we would take all the
+[783.2] leads. We'd get all the information and
+[785.6] we changed it from what class as being
+[787.4] like a cold web lead to a hot lead. We'd
+[789.6] have the bank statements. We have
+[790.9] everything they need to know whether
+[791.9] it's about pensions or mortgages or
+[794.5] whatever it is that they wanted. We'd
+[796.6] factf find, get all the information that
+[798.2] they want, and then sell it as a hot
+[799.8] lead. And we got paid about six or seven
+[802.2] times more for a hot lead than we did a
+[804.8] cold web lead. and it was very easy to
+[807.4] do for us. So we we transition on that.
+[809.8] In the finance sector, we've made
+[811.7] probably the most money if I'm being
+[813.0] honest in the finance sector. U but I
+[815.4] game is treated as well. And then just a
+[818.2] lot of um local lead genen sites in a
+[821.1] lot. I mean we it's hard because
+[823.0] sometimes I do these podcasts and they
+[824.4] say how many different websites do you
+[826.2] have? And legit man I don't know like
+[828.4] there's there's well over a thousand
+[829.8] different websites but how many are
+[831.8] earning maybe only 650 700 something
+[835.4] like that. it it fluctuates slightly,
+[837.7] but we've got a hell of a lot of
+[839.5] different websites in a hell of a lot of
+[842.1] different niches. Um, I kind of like
+[844.6] that because of the diversity side of
+[846.3] things that we then start to understand
+[848.3] the different nuances from one industry
+[850.7] to the next of what you need and what
+[852.4] you don't need. Um, so yeah, I'd say
+[855.4] local lead gen affiliate and then the
+[858.2] finance sector has been the the main
+[859.8] thing. Something we've never really
+[861.0] touched on is e-commerce SEO and drop
+[863.9] shipping and stuff like that. It's not
+[865.7] really something that there's only so
+[868.0] much you can do and I've already got too
+[870.0] much on.
+[871.7] Well, yeah, as you just said, you're
+[873.0] you're really diversified anyway. Um,
+[875.7] most people would probably ask how are
+[879.3] you how do you have such a high success
+[881.6] rate with being so diversified, right?
+[883.8] You just said there's nuances to every
+[885.4] niche. You need to know know niches. How
+[887.0] do you see such success across all these
+[889.0] different niches, across all these
+[890.2] different types of businesses? So that
+[892.1] that's a great question to ask Charles
+[894.1] because people only want to know about
+[896.6] your successes. They don't want to know
+[898.4] about your failures. And for every one
+[900.7] site that we build, we might have two or
+[902.6] three failures. And when I say failures,
+[904.2] it's not that they don't rank. We can
+[905.7] get them ranking. We know what we need
+[907.0] to do to get them ranking, but it's
+[909.5] clients like we we rank we ranked for
+[912.2] about four years number one to do with
+[914.1] like teeth implants in the UK in so many
+[916.2] areas. Could we monetize it? No. like we
+[919.4] could not find a dental practice that
+[921.7] because we it might be all over the UK
+[923.4] where the inquiries were coming from
+[924.6] like oh we're only based in Manchester.
+[925.9] I'm like you have people traveling over
+[927.7] to Turkey to have your teeth done so
+[929.5] surely they're going to travel to
+[930.5] Manchester but whether it's just that
+[933.2] they was naive and they just didn't
+[935.0] understand what we was trying to
+[936.2] generate. So we changed those sites to
+[938.0] like display ads media vine or isoic or
+[941.4] thrive um AdSense and stuff like that.
+[943.6] But along the way there's been
+[945.8] industries where we thought this would
+[948.6] do really well and it's just not
+[950.6] monetized into being something and we
+[952.2] might have spent £40,000 on ranking that
+[954.2] website but the actual comm we might
+[957.8] only get two300 pound a month out of it
+[959.5] and it's not it's not really been it's
+[961.7] not really done great and we've got
+[963.0] other niches where we've spent£10,000 on
+[966.4] building the site and getting it ranking
+[967.7] for all the terms and it makes us five
+[970.3] 10 grand a month. So you're like, "Oh my
+[972.2] god, this is ridiculous." And and do you
+[974.5] know what? Out of the 600 plus niches
+[977.0] that we're in, if you ask me now, back
+[980.2] then the top 50 niches that make us the
+[983.5] money, I don't think I would have chose
+[985.4] one of them. If you ask me to name 50
+[987.5] niches now, I don't think I would have
+[988.7] chose one of them out the top 50 that's
+[990.9] there that's earn money because they're
+[992.1] so random. Some of the ones you start
+[994.2] off as being plumbing or electricians
+[995.9] and then you start learning more like
+[998.1] let's say a joiner. I'll give a niche
+[1000.2] away. Like we do a lot of outbuildings
+[1001.8] in gardens like where it's like gyms in
+[1003.7] a garden, offices in the garden and
+[1005.7] they're like timber huts and we started
+[1009.2] off as being a joiner and then they
+[1010.9] started to go this has gone all the rage
+[1013.4] and and obviously with co and stuff
+[1015.4] everyone was wanting this office in the
+[1017.0] garden and gym in the garden and stuff
+[1019.5] and now we generate about 60 or 70 leads
+[1022.6] a day for these timber. They cost about
+[1025.8] we charge out about 15,000 and probably
+[1027.9] cost about five to build them. Um, but
+[1031.1] the industries you wouldn't have thought
+[1032.7] like gym out building or something like
+[1036.0] that would be such a lucrative business.
+[1038.9] I wouldn't have thought that. But you go
+[1041.0] down a rabbit hole of you're in with a
+[1043.0] client, they then start telling you what
+[1044.4] works and it just moves on from there
+[1046.8] really. So the success comes from a lot
+[1050.0] of testing. Um, and then just just every
+[1053.6] single day, every day is a school day.
+[1055.4] We still learn. I still get on the phone
+[1057.5] to you once a month. Charles, come on.
+[1060.1] What what what what's going on here and
+[1061.8] stuff like that. And then you give me
+[1062.8] different ideas and go, "Right, I'm
+[1064.0] going to go and test that." And I feed
+[1065.2] the information back to you. You like it
+[1067.7] because you get the in the kind of
+[1069.8] testing from all these different
+[1071.0] industries. So, you're ahead of the
+[1072.8] curve all the time, but you're always
+[1075.2] you're always on the prowl and the
+[1076.7] lookout for what's working now. Um, and
+[1080.5] yeah, it's just it's just good to be
+[1082.2] able to have the R&D team that you
+[1084.3] allowed us to set up because we started
+[1085.9] to make money and from there then we
+[1088.8] like you said do a lot of myth busting
+[1090.2] and see what works.
+[1092.3] Well, so I was actually going to ask you
+[1094.4] how do you scout out opportunities? But
+[1097.0] it seems maybe like you just uh go into
+[1100.2] a niche thinking it's going to be
+[1101.4] profitable and then you find out what's
+[1103.1] actually profitable inside that niche.
+[1105.7] So we we the easiest way of explaining
+[1108.2] it is if you was going fishing and
+[1110.8] you've got a fishing rod, you're only
+[1113.0] ever going to catch one fish, right? So
+[1115.4] we go and do this cheat system where
+[1117.1] we're going to have the biggest net in
+[1118.4] the world on the back of the boat and we
+[1120.4] catch every single fish, right? And we
+[1122.4] go and catch every fish in our net. And
+[1124.7] at that point, if it's a small fish that
+[1126.5] we don't want, we throw it back in the
+[1127.7] sea. And if it's a big fish that we do
+[1129.3] want, we keep hold of it. And and it's
+[1131.5] kind of cheating to a certain degree.
+[1133.0] But that's kind of how we go broad. We
+[1135.9] see what works and then we micro niche
+[1138.2] it down into being where do you make
+[1140.4] your profits? Where do you make your
+[1142.1] money? And then from there then we go
+[1143.5] right let's start doing some exact match
+[1145.0] domains or partial match domains on this
+[1147.8] specific product that makes you all the
+[1149.4] money. I'm not interested in getting you
+[1151.4] if you're a joiner and you're doing
+[1152.7] doors. You don't make much money of
+[1154.6] doing doors. You make a lot of money on
+[1156.0] doing the outbuildings and gyms. Let's
+[1158.5] just get you more of those leads. And
+[1160.1] that's kind of how we're scouted out. We
+[1162.2] go as broad as we can and then we narrow
+[1164.6] it down into where the money is. And
+[1166.4] then where the money is then obviously
+[1167.5] we double down on making certain that we
+[1170.9] might have three or four different
+[1172.1] websites for that one specific product.
+[1175.3] They're a lot easier to rank. They're a
+[1177.0] lot higher ticket value, but you don't
+[1179.0] know what they are until you started to
+[1180.8] deal with the clients.
+[1183.4] So you keep on mentioning about like
+[1185.3] having the joiner and the plumber and
+[1187.0] that kind of stuff. And you obviously
+[1189.3] need a team to be able to carry out this
+[1191.7] kind of scalable operation and all that
+[1193.9] kind of stuff. And even to the point
+[1195.4] like you said um when you first got into
+[1198.0] it, you didn't know to you didn't know
+[1199.8] how to develop, how to design, how to do
+[1201.3] all the different things that you need
+[1202.1] to kind of do as an SEO, right? So you
+[1203.4] need to get people to do it for you. How
+[1205.0] would how how did you or how do you go
+[1207.5] about building such a strong team to be
+[1209.8] able to carry out all of this work
+[1211.6] across different niches and different
+[1213.1] verticals and everything at the same
+[1214.4] time?
+[1215.6] So
+[1217.1] obviously you know quite a lot of them
+[1218.5] because you've trained you've trained
+[1219.7] majority of them up. Um and you've known
+[1221.5] that they've all now been with me for
+[1223.0] for nearly 10 years. Um they all started
+[1225.5] out as being apprentices. They they're
+[1227.9] all they're all rewarded nicely. So
+[1230.1] they're all well paid. They they I allow
+[1232.6] them to have any new idea that they
+[1234.4] have. They get 25% of that website. So
+[1237.8] even though the whole the the whole team
+[1240.2] build out the site for them, they come
+[1242.0] up with an idea. It's their idea. it's
+[1244.2] their site. They get 25%.
+[1246.9] They go and build these assets up and
+[1249.0] they end up earning more money on their
+[1251.3] assets than they do actually on a wage.
+[1253.9] Um, so they're seeing the growth
+[1255.7] themselves. A lot of them now, the main
+[1258.0] six that we employed right at the very
+[1260.2] start, they're all directors of the
+[1261.7] company. So they're all well looked
+[1264.1] after. But I think I think a big thing
+[1266.6] and it sounds quite arrogant this but
+[1269.3] because they see me every day when I
+[1272.2] don't really need to but working hard,
+[1274.7] rolling up my sleeves, putting the
+[1276.2] effort in, speaking to them all and
+[1277.9] trying to say, "Come on, every day is a
+[1279.8] school day. How can we progress this?
+[1281.2] How can we progress this?" They've now
+[1283.4] got that mentality that they work hard.
+[1286.2] They understand that when they worked
+[1287.5] hard, they're rewarded. I think they
+[1290.2] love it like I love it. like it it SEO
+[1292.9] is a bit like a game as well. Like I
+[1294.6] think like some of these are gamers that
+[1296.4] think like to get to the top of Google
+[1298.6] is a game and if we can keep finding
+[1301.1] ways to get there then happy days. So I
+[1303.6] think it's as an industry it's quite
+[1305.2] rewarding
+[1306.7] when you know what you're doing and I
+[1308.5] think that they enjoy it. I think we've
+[1309.8] got a good team. I think my role model
+[1311.8] more now is being a cultural architect.
+[1314.3] So making certain that the culture and
+[1315.8] everyone's happier within the business
+[1317.8] of what they're doing and yeah I I feel
+[1321.0] like we've got a very happy and
+[1323.2] successful team around me and they're
+[1326.8] all they all seem very happy and they're
+[1329.2] all well rewarded. So I think I think it
+[1331.6] works well for everyone.
+[1334.0] Okay. So the so the final kind of thing
+[1335.9] I wanted to talk to you about um which
+[1338.1] is maybe going to help that team go to
+[1342.0] even the next level of productivity and
+[1344.0] stuff is the future of the industry
+[1346.8] which is AI and the uh I want to ask you
+[1349.5] kind of it's kind of a twoin one
+[1350.6] question. So I want to ask you what are
+[1352.6] your thoughts on the current state of AI
+[1356.2] in the SEO industry and its effect or
+[1358.6] its effect so far on the SEO industry
+[1361.3] and what do you think it will be like in
+[1364.0] uh in the future in terms of its effects
+[1366.0] on the industry as well as things like
+[1367.4] Google SGE and its effects like that. So
+[1369.6] in general I kind of want to ask you
+[1371.0] what are your thoughts on AI now in SEO
+[1373.1] and in the future in SEO?
+[1375.8] So my thoughts initially is you've got
+[1378.4] to be embracing it because now it's it's
+[1380.4] there now. So you've got to embrace it.
+[1382.7] So that's thought number one. Even
+[1385.1] though I do feel it is going to replace
+[1387.4] a lot of people's jobs in the long run.
+[1389.7] Um which is sad to see. Um the end of
+[1393.6] the day it's one of them if you don't
+[1396.3] kind of embrace it you're just going to
+[1398.7] fall behind. Um there's a there's a good
+[1401.0] saying if you don't innovate you're
+[1402.5] going to evaporate. So for that reason
+[1405.3] you need to innovate and if that means
+[1407.8] you need to adapt to using AI you need
+[1409.7] to adapt to using AI. Um it's a big
+[1412.4] subject in R&D in our R&D team and our
+[1415.0] testing team. What can we do? Um we've
+[1417.8] invested in auto blogging which is an AI
+[1420.4] tool that mass creates content. Some
+[1423.4] people have seen amazing results by it.
+[1425.4] Um it's like one click of a button can
+[1427.6] generate 500 articles uploads it to
+[1429.5] WordPress. It's scaling out topical
+[1431.0] authority. Google's got a massive
+[1433.5] problem because people now can scale
+[1435.4] content to another level very quickly
+[1437.9] and it's going to cost them a fortune
+[1439.5] for their cost of retrieval of ranking
+[1441.4] the sites.
+[1443.6] Where it is at the moment is a lot of
+[1445.4] people are crushing it using AI. Um
+[1448.9] long-term even yesterday in the private
+[1451.1] mastermind groups that you're in, you
+[1452.5] were showing me this with you guys like
+[1454.0] AI AI teams now being created whether
+[1457.4] it's graphic design, videography.
+[1460.5] I I don't know if I'm being 100% honest.
+[1463.0] I'm all ears. I'm I come I'm going to be
+[1465.3] speaking to you on a monthby- monthth
+[1466.7] basis saying like how can we be
+[1469.3] embracing and adapting to use AI more?
+[1472.6] How can my graphic designers that I love
+[1474.7] to pieces innovate to be using AI to
+[1478.1] make their job easier and be able to
+[1480.2] scale more as opposed to replacing them?
+[1483.0] How can they use it to generate instead
+[1485.4] of them generating 40 images a day, can
+[1488.6] they now generate 80 images a day? Um,
+[1491.4] and whether they use midjourney or what
+[1493.4] other AI kind of image creation tool or
+[1495.6] whatever video creation tool they're
+[1497.7] going to use, I don't know. Um, it it's
+[1501.5] I feel like I'm back to square one in
+[1503.4] learning. Um, so I'm probably not the
+[1507.2] best person to speak you. I'd probably
+[1508.7] say you need to go to somebody like
+[1510.5] yourself. If someone asks me, I'll be
+[1512.1] like, Charles, what do you think about
+[1514.1] this? Um, so I feel you need to embrace
+[1517.3] it. I think if you don't innovate,
+[1518.5] you're going to evaporate. But it's
+[1521.2] scary. It's scary times in my opinion
+[1524.2] with how quick people are going to be
+[1526.1] able to adapt and grow sites way faster.
+[1529.8] Like people talk about, oh, back in pre-
+[1532.8] pander and pre penguin was the glory
+[1534.6] times. And I'm thinking, now could be
+[1536.8] the glory times if people adapt to using
+[1538.6] AI. now could be the glory times way
+[1541.0] more than any other time. You could
+[1542.6] scale out what I've done and it's took
+[1544.7] me 10 11 years. This could be done in in
+[1547.6] months um if done correctly. So I I
+[1551.5] would I partly worry um but then I
+[1554.3] partly go I need to just embrace it and
+[1557.0] see how I can use it to my best
+[1560.2] advantage.
+[1561.5] I I completely agree with you. I think
+[1563.0] it's the the opportunity needs to be
+[1565.7] taken to the maximum it can be taken to,
+[1569.4] but with an air of caution, right? Like
+[1571.6] you you want to make sure that you know
+[1573.2] that you're not going to be kind of
+[1574.6] feeding into your own doom, the end of
+[1577.2] your the end of your own self, right?
+[1579.1] So, I really appreciate you coming on,
+[1580.5] mate. It was one of the most interesting
+[1582.3] interviews I think I've ever done. And I
+[1584.3] think there's going to be a lot of
+[1585.1] people in the comments who are going to
+[1586.1] be really interested to hear more from
+[1587.7] you as well. So, is there anywhere that
+[1589.3] uh people can find you as well online?
+[1591.4] I'm on I'm on Facebook. I'm on Twitter.
+[1593.1] I'm on Instagram. Just search James
+[1594.6] Douly or James Douly SEO. Um you'll
+[1597.0] you'll find my profiles on there. I
+[1598.8] think it's James_DY on Twitter. I'm
+[1601.6] going to start being more I' I've
+[1603.7] started to realize that now with AI
+[1606.1] coming along, I do need to start having
+[1608.1] a more of a personal brand myself. So
+[1610.3] they knowing who's behind certain
+[1611.7] websites. So yeah, I'm going to be doing
+[1614.2] a lot more podcasts, a lot more social
+[1616.0] media and stuff like that. So the um I
+[1618.6] appreciate you having me on Charles.
+[1620.2] Right. Thanks for one, mate. See you
+[1621.4] later, guys.

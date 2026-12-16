@@ -1,0 +1,1806 @@
+[0.0] Hey everyone, my name is Samo and welcome to the 
+answer engine optimization or AEO course by HRS.  
+[6.1] In this course, I'll be teaching you how to get 
+traffic from AI search and to get more brand  
+[10.4] visibility in it. This course will have a heavy 
+focus on execution. And while the topic might  
+[15.9] be new to many of you, I don't want you to feel 
+intimidated, especially if you have a background  
+[21.0] in SEO because SEO is the foundation of AEO. Now, 
+here's why you need to pay attention to this right  
+[28.4] now. As of December 2025, the presence of an AI 
+overview on Google reduces the click-through rate  
+[33.7] for the number one ranking page by 58%. That means 
+for every 100 clicks you used to get, Google now  
+[40.4] keeps 58 of them. Chat GPT alone has 900 million 
+weekly users. It handles roughly 12% of Google  
+[47.1] search volume. And AI traffic to websites has 
+grown 9.7 times in the past year. So, you can  
+[53.9] either ignore the shift and watch your traffic 
+shrink while raising your fist at the clouds,  
+[58.7] or you can learn how it works and capitalize on 
+it. Because here's the thing most people miss.  
+[63.6] In June 2025, AI search accounted for just 0.5% 
+of our traffic, but it drove 12.1% of our signups.  
+[72.0] That's a 23 times higher conversion rate than 
+organic search. Search has changed and it's no  
+[77.8] longer just about clicks because AI traffic is 
+one of the highest converting channels we've  
+[83.4] ever seen. So, let's start with the basics. In 
+this first lesson, I'm going to explain what  
+[87.6] AEO actually is, why it matters, and give you 
+a road map for the entire course so you know  
+[93.2] exactly what's coming. So, what is answer engine 
+optimization? AEO or answer engine optimization  
+[100.4] is the practice of making your content visible and 
+useful to AI systems that deliver direct answers.  
+[106.7] That's Google AI overviews, ChatGBT, Perplexity, 
+Gemini, Copilot, basically any platform where  
+[113.1] AI is generating a response and choosing who to 
+site. You'll also hear this called GEO, generative  
+[119.2] engine optimization, or LLMO, large language model 
+optimization. They all mean essentially the same  
+[125.8] thing. So, we'll use AEO throughout this course. 
+Now, you might be wondering, how is this different  
+[131.0] from traditional SEO? Well, in traditional 
+SEO, you optimize web pages to rank higher  
+[136.2] in a list of search results. You're competing 
+for positions. The user sees your blue link,  
+[141.0] clicks it, and lands on your site. In AEO, there 
+is no list. The AI reads from dozens of sources,  
+[148.9] synthesizes an answer, and decides who to mention 
+or site. You're not competing for a position,  
+[154.2] you're competing for a mention. And the rules 
+for getting mentioned are a bit different  
+[158.2] from the rules for ranking in organic blue link 
+results. Now, we'll break down exactly how that  
+[163.2] works in module one. But for now, the key thing 
+to understand is this. AEO doesn't replace SEO.  
+[170.2] It builds on top of it. Think of SEO as your 
+foundation and AEO as futureproofing your  
+[175.2] online presence. The fundamentals still matter. 
+quality content, authority, technical health,  
+[181.0] but the strategy needs to evolve because 
+the way people find information is changing.  
+[186.9] Now, I know some of you might be thinking, "Is AI 
+just going to kill SEO completely?" And I get it,  
+[193.1] but this is not the end of SEO. Ethan Smith from 
+Graphite talked about the zero sum bias on HR's  
+[198.9] podcast, and this is a cognitive bias based on 
+the assumption that if something new goes up,  
+[204.4] something old must go down. And we saw the exact 
+same thing in 2010 when the app store blew up.  
+[211.0] Everyone said, "The web is going away. Mobile apps 
+are taking over. Only old people use websites."  
+[217.4] And yes, mobile apps did blow up. That promise 
+was real. But the web didn't die. It grew  
+[223.8] alongside these apps. AI search is likely going 
+to be the same story. It is growing fast. Those  
+[229.9] numbers I just showed you are real. But Google 
+still processes billions of searches per day.  
+[236.0] Traditional organic traffic still drives massive 
+business value. So, the smart move isn't to panic,  
+[242.5] it's to play both games. And let me be real 
+with you, most businesses haven't even started  
+[248.2] thinking about this. We looked at HF's own data 
+and found that our content and product pages have  
+[253.2] been mentioned 7,470 times across 2,39 pages in 
+AI search without any effort to optimize for it.  
+[263.6] That's all happening organically because we've 
+been doing solid SEO and creating content that  
+[268.9] people find useful. Now, imagine what happens when 
+you actually start intentionally optimizing for  
+[274.5] this. When you know which platforms site 
+what, when you understand how AI decides  
+[280.1] who to recommend when you're actively building the 
+signals that make AI want to mention your brand.  
+[286.3] That's exactly what this course will teach you. 
+The course is broken down into four modules plus  
+[291.5] this introduction. Module one is about how AI 
+search actually works. We'll cover the mechanics,  
+[297.1] how AI finds content, how it decides what to site, 
+how different platforms like Chat GBT, Google AI  
+[303.4] overviews, and Perplexity actually differ from 
+each other, and what AI visibility actually looks  
+[309.2] like for different types of businesses. This is 
+the foundation that makes everything else make  
+[314.8] sense. Module two is all about strategy. I'll show 
+you the data behind why brand mentions are the  
+[319.6] single strongest lever for AI visibility, stronger 
+than backlinks, domain rating, or anything else.  
+[326.6] You'll learn keyword research for AEO, prompt 
+research, and how to figure out where your brand  
+[331.4] stands versus competitors. Module three is about 
+execution. This is where the actual work happens.  
+[338.0] How to create content that gets cited, how to earn 
+mentions and citations for other sites, YouTube  
+[343.5] optimization for AI visibility, which no other 
+course covers, and the technical stuff to make  
+[349.1] sure AI can actually find and crawl your content. 
+In module four is about measurement. You'll learn  
+[355.4] how to set up your analytics for AI traffic, how 
+to run competitive audits to find your brand gaps,  
+[360.7] and how to evaluate whether AEO is actually worth 
+the investment for your business. By the end of  
+[366.5] the course, you should be able to put together 
+a concrete action plan that's bespoke for your  
+[371.5] business with workflows to actually do this stuff 
+immediately. All right, so that's the lay of the  
+[377.8] land. In the next lesson, we're diving straight 
+into how AI search engines actually find and site  
+[383.5] content, including the concept of query fan out, 
+which is probably the single most important thing  
+[388.8] to understand about why AI search works the way 
+that it does. I'll see you in the next lesson.  
+[394.6] Hey, it's Samo and welcome to the first module 
+which is on how AI search actually works. In this  
+[400.0] lesson, I'm going to walk you through the three 
+things you need to understand about how AI search  
+[404.3] engines find, evaluate, and site content. Because 
+here's the thing, if you don't understand how AI  
+[410.8] search works under the hood, every optimization 
+tip you hear is just going to feel like a random  
+[417.6] list of tactics. And I don't want that for 
+you. I want you to understand the why behind  
+[422.2] every strategy we cover in this course. Let's 
+get started. So where does AI actually get its  
+[428.2] information? This is probably the most important 
+distinction to understand. AI search engines have  
+[433.8] two sources of information and they work very 
+differently. The first is training data. This  
+[438.8] is the massive collection of text that the AI was 
+originally trained on. So books, websites, PDFs,  
+[445.6] social media, YouTube transcripts, basically a 
+snapshot of the internet. So when you ask ChatGpt,  
+[452.8] "Who is the CEO of Apple?" and it instantly 
+says Tim Cook without searching anything,  
+[458.4] that's coming from training data. It already 
+learned that pattern. But here's the problem  
+[462.4] with training data. It's static. It gets updated 
+maybe every 6 months or so. So if you launched  
+[468.6] your product last week, the AI doesn't know 
+about it yet. not from training data at least.  
+[474.1] And that's where the second source comes in, real 
+time retrieval. This is where rag or retrieval  
+[478.8] augmented generation comes into play. It sounds 
+complicated, but Patrick Stock said it best.  
+[484.3] Uh then you've got the the retrieved pages, which 
+is like a secondary process. So you've got the  
+[489.4] the trained LLM data and then you've got the data 
+where it goes out and fetches a bunch of relevant  
+[494.8] pages and those come with other probabilities. 
+For example, when ChatGpt or Google's AI mode  
+[500.3] needs fresh information, or when the question 
+is too specific for training data alone,  
+[505.3] it goes out, it searches the web using APIs, it 
+pulls back a bunch of pages, reads through them,  
+[511.4] and then generates a response based on what 
+it found. Now, why does this matter for you?  
+[516.9] Because it means there are two ways to influence 
+what AI says about your brand. The first is to be  
+[522.3] mentioned so widely across the web that you're 
+baked into the training data itself. And second  
+[528.5] is to make sure your content shows up when the 
+AI searches the web in real time. And guess what?  
+[534.8] We already know how to do that. That's SEO. The 
+skills you already have from traditional SEO,  
+[540.2] ranking in Google, earning backlinks, creating 
+quality content, those directly influence  
+[545.1] whether AI picks up your pages during real-time 
+retrieval. Now, here's where it gets interesting.  
+[550.2] The AI doesn't just search for the exact thing you 
+typed in. Let me explain. Search engines used to  
+[555.9] work one to one. One query, one set of results. 
+Then they evolved to many to one where different  
+[561.9] queries like Sydney plumber and plumbing service 
+in Sydney could return the same results. But AI  
+[568.6] search has flipped the model to one to many. One 
+search gets expanded into many. And this technique  
+[576.4] is called query fo. For example, when someone 
+enters a prompt like, "Plan me a 5-day trip to  
+[581.8] Japan in November." The AI fans it out into dozens 
+of smaller longtail subqueries. Things like, "Best  
+[588.4] neighborhoods to stay in Tokyo, November weather 
+in Kyoto, Japan Rail Pass worth it?" All running  
+[594.0] simultaneously behind the scenes. It then pulls 
+information from multiple sources across the web  
+[600.3] and combines it into one complete answer. In 
+fact, research from Seir Interactive in Nective  
+[605.8] found that the average prompt triggers 9 to 11 
+fan out queries with some going as high as 28.  
+[613.1] And ChatGpt's deep research mode ran 420 searches 
+for a single query about buying a red phone case.  
+[621.1] So, if your content ranks for those niche specific 
+queries, your brand has a much better chance  
+[626.2] of being included in the AI's final response. 
+And this is a huge shift from traditional SEO  
+[632.4] where you could optimize one page for one target 
+keyword and call it a day. In AI search, you need  
+[639.0] to be relevant across an entire topic. And I could 
+even argue across an entire niche. Because if your  
+[646.5] page about how to start a podcast only covers the 
+basics, but doesn't mention equipment, hosting, or  
+[653.5] promotion, the AI is going to find someone else's 
+page that does. Now you might be wondering, can I  
+[660.7] see these fanout queries? You sure can. In the AI 
+responses report in HFS brand radar, you can see  
+[666.7] the fan out queries for chat GPT and perplexity 
+prompts. But there's an important caveat. Despina  
+[672.1] from HFS wrote in her guide on query fan out that 
+these aren't like traditional longtail queries.  
+[678.0] They're synthetic, generated by AI in the moment. 
+They're inconsistent. The same prompt can trigger  
+[684.8] different fanouts every time. And over 95% of 
+them have zero search volume because real humans  
+[692.3] would never type them. So don't think of fano 
+queries as a new keyword list to optimize for.  
+[698.4] Think of them as a window into what topics the 
+AI considers important for a given question.  
+[704.7] We'll get into exactly how to use this 
+strategically in module 2 because for now  
+[709.0] we need to talk about how AI decides who to 
+actually site. In traditional search rankings  
+[714.9] are relatively stable. Like if you're number three 
+for a keyword today, you're probably going to be  
+[719.2] somewhere around there tomorrow. But AI citations 
+are probabilistic. Patrick Stocks explained this  
+[724.6] really well. He said, "AI outputs are built on 
+probabilities on top of probabilities on top of  
+[730.6] probabilities. The training data creates patterns. 
+The retrieve pages add their own signals and then  
+[736.9] there's a temperature setting that introduces 
+randomness so the AI doesn't generate the exact  
+[742.5] same answer every time." Now, what that means in 
+practice is that if you ask the same question five  
+[748.3] times, you might get cited three out of five. Or 
+the AI might mention your competitor twice and  
+[754.3] you twice and someone else once. There's no fixed 
+position to rank for. This is why we talk about AI  
+[760.3] visibility rather than AI rankings. It's more like 
+a probability distribution than a leaderboard.  
+[766.7] Now, that said, there are patterns in what gets 
+cited more often. Based on the data we've studied  
+[771.9] at HRES, consensus matters. If multiple sources on 
+the web say the same thing about your brand, AI is  
+[778.6] more likely to repeat it. And the more places your 
+brand is mentioned in a consistent way, the higher  
+[784.1] the probability the AI picks it up. Freshness 
+matters. AI cited content tends to be about 25%  
+[790.8] fresher than what you'd see in a traditional SER. 
+The AI is actively looking for recent information,  
+[796.6] especially for topics that change. Authority 
+still matters. Pages that rank well in traditional  
+[802.4] search have a major head start. Our data shows 
+that 76% of AI overview citations come from pages  
+[809.4] already in the top 10 of Google. So, I'll hit that 
+gong one more time. SEO is the foundation of AEO,  
+[817.2] but it's not only about Google rankings. 14% of 
+pages cited in AI overviews don't rank in Google's  
+[824.1] top 100 at all. And for platforms like Chad GBT, 
+the overlap with Google's results is even lower.  
+[831.3] So there's real opportunity for brands that aren't 
+dominant in traditional search to still show up  
+[836.8] in AI. So let's tie all of this together. 
+AI search engines pull from training data  
+[841.9] and real time web search. They expand your one 
+query into dozens of subqueries through fan out.  
+[848.4] They merge and score results from all of 
+those searches. and then they generate a  
+[852.6] response that's probabilistic, not fixed, based 
+on patterns, consensus, freshness, and authority.  
+[859.6] Understanding this process is what makes every 
+other lesson in this course make sense. So when I  
+[865.2] tell you to earn more brand mentions, it's because 
+of how consensus drives probability. When I talk  
+[871.0] about topic coverage, it's because of query fan 
+out. When I say that SEO is the foundation again,  
+[877.7] it's because 76% of citations come from pages 
+already ranking well. Now that you understand the  
+[883.7] mechanics, the obvious next question is, do all 
+AI platforms work the same way? And the answer is  
+[892.6] not even close. Not even close. In the next 
+lesson, we're going to compare AI overviews,  
+[897.2] chatbt, Perplexity, and Google's AI mode side 
+by side. And the data on how different they  
+[903.5] are is pretty surprising. I'll see you in the 
+next lesson. Hey, it's Samo and welcome to the  
+[908.8] second lesson which is on the differences between 
+AI search platforms. Now, in the last lesson,  
+[914.0] I covered how AI search engines find and site 
+content. But here's what I didn't tell you.  
+[919.5] They don't all do it the same way. And this 
+matters a lot more than most people realize.  
+[925.3] Because if you're treating AI search as one 
+thing and optimizing for it the same way across  
+[930.5] the board, you're likely leaving visibility on 
+the table. So in this lesson, I'm going to break  
+[935.6] down the major AI search platforms like Google's 
+[clears throat] AI overviews, Google's AI mode,  
+[940.7] ChatGpt, and Perplexity, and show you the data 
+on just how different optimization for these  
+[946.6] platforms are. Let me start with a stat that 
+might surprise you. We looked at the top 50  
+[950.9] most cited domains across Google AI overviews, 
+ChatgBT, and Perplexity. And out of those 50,  
+[957.2] only seven appeared on all three platforms. That's 
+only a 14% overlap. Think about that for a second.  
+[964.5] If you're only optimizing for one platform, 
+you're potentially invisible on the others.  
+[969.8] And it gets even more interesting when you look 
+at what each platform actually prefers. Google AI  
+[975.0] overviews favor authoritative established sites. 
+Think health, finance, encyclopedic content,  
+[980.9] and Google owned properties like YouTube. In fact, 
+YouTube accounts for about 5.6% of all AI overview  
+[988.2] citations. And just look at how fast they're 
+adding YouTube videos to their AI overviews.  
+[993.6] And obviously, Reddit's big here, too. ChatGpt 
+leans heavily toward publishers and media.  
+[999.0] For example, authoritative sites like Reddit, 
+Wikipedia, Amazon, Forbes, Business Insider,  
+[1004.8] and Wired are some of the most cited domains 
+here. In fact, the median domain rating of  
+[1010.0] Chat GBPT's top-sighted pages is 90. So, it's 
+pulling from high authority publishers, and  
+[1016.4] that's partly because of licensing deals OpenAI 
+has with some of these outlets. Perplexity is  
+[1022.0] actually the most aligned with traditional Google 
+search. About 28.6% 6% of perplexity citations  
+[1028.0] come from pages that rank in Google's top 10. 
+Compare that to Chat GBT, which only overlaps  
+[1033.4] with Google's top 10 about 8 to 10% of the time. 
+So, if you're already ranking well in Google,  
+[1039.5] Perplexity is probably where you'll see the most 
+immediate AI visibility. And then there's Google's  
+[1044.7] AI mode. Now, you might assume that since AI 
+mode and AI overviews are both Google products,  
+[1050.6] they'd site similar sources. Well, they don't. 
+The citation overlap between AI overviews and  
+[1056.5] AI mode is only 13.7%. Despite the fact that 
+their answers are 86% semantically similar,  
+[1064.5] meaning they're saying similar things but 
+pulling from completely different sources.  
+[1069.7] AI mode's top-sighted domain is YouTube by a 
+wide margin, followed by Google and Wikipedia.  
+[1076.6] We also found that it cites Quora 3.5 times more 
+than AI overviews and pulls from social platforms  
+[1083.0] like Facebook and Instagram much more heavily. So 
+the takeaway here is clear. AI search is not one  
+[1089.7] thing. Each platform has its own index, its own 
+biases, and its own preferences for what kind of  
+[1095.7] sources it likes to site. So which platform should 
+you focus on? This is the practical question and I  
+[1102.2] think it's important to be strategic here rather 
+than trying to optimize for everything at once.  
+[1107.6] There are really two things to consider. 
+The first is market share. As of right now,  
+[1111.8] Google's AI features and chat GBT account 
+for the vast majority of AI search traffic.  
+[1117.0] Proplexity is growing, but it's still a fraction 
+of the volume. So, if you have to prioritize,  
+[1122.9] Google and chat GBT are where most of the eyeballs 
+are, at least for now. The second thing to  
+[1127.6] consider is how much overlap there is between what 
+you're already doing in SEO and what each platform  
+[1134.0] rewards. If you're already ranking well in Google, 
+you have a natural head start with AI overviews  
+[1138.8] and Plexity. So, why not lean into it? 76% of AI 
+overview citations used to come from pages already  
+[1146.3] in Google's top 10. And I say used to because that 
+number has dropped. A more recent study shows it's  
+[1152.5] now closer to 38%. Which is still a lot. AI 
+overviews are increasingly pulling from pages  
+[1158.6] outside the top 10, including YouTube and Reddit. 
+So, the connection between Google rankings and AI  
+[1163.8] citations is weakening. Chat GBT is much more 
+interested in publisher authority and editorial  
+[1170.4] content. So, if your brand gets mentioned 
+on Forbes, in a Reddit thread, or on a niche  
+[1175.4] review site, that might matter more for ChatGpt 
+visibility than your own pages Google ranking.  
+[1182.5] And here's something a lot of people miss. Many of 
+the top sighted domains in AI search don't get any  
+[1188.0] traditional search traffic at all. AI visibility 
+is its own game. Now, if you want to see the top  
+[1194.6] domains for a specific platform, you can check 
+that in HR brand radar. Just run a blank search  
+[1199.6] and go to the cited domains report. Then you 
+can filter using your desired AI platform.  
+[1204.6] What you'll typically see is that the websites 
+citing your brand are different on each platform.  
+[1210.0] A domain that shows up heavily in AI overviews 
+might barely appear in ChatGBT and vice versa.  
+[1215.9] This is why a one-sizefits-all approach to AEO 
+doesn't work. Now, the good news is you don't  
+[1221.7] need to build completely separate strategies 
+for each platform. A lot of the fundamentals,  
+[1226.6] creating quality content, earning mentions, 
+building topical authority help across the  
+[1231.8] board. But knowing where each platform pulls from 
+helps you prioritize your efforts. For example,  
+[1238.4] if chat GBT is a big traffic driver for your 
+niche, you'd want to focus on getting mentioned  
+[1243.3] on high DR editorial sites and publishers. If AI 
+overviews matter more, YouTube and Reddit should  
+[1249.4] be on your radar. We'll get into these specific 
+strategies in modules 2 and three. But for now,  
+[1254.8] the key thing to understand is that each platform 
+is its own ecosystem with its own rules. Now,  
+[1261.9] before we actually start optimizing for AI search, 
+there's something else you need to understand.  
+[1267.8] What does winning an AI search even look like? 
+Because it's not just about getting a link or  
+[1273.3] a mention. So, in the next lesson, I'm going to 
+break down the different types of AI visibility  
+[1278.5] and why some of them might be more valuable to 
+you than others. See you in the next lesson.  
+[1283.2] Hey, it's Samo and welcome to the third lesson 
+in module one. Now, in the last two lessons,  
+[1287.4] I covered how AI search engines find and site 
+content and how each platform works differently.  
+[1293.2] But there's a question we haven't answered yet. 
+What does winning in AI search actually look like?  
+[1299.5] Because most people hear AI visibility, 
+and they think it means one thing,  
+[1304.4] getting a link in an AI response. But that's 
+just one piece of the puzzle. And honestly,  
+[1309.4] it might not even be the most valuable 
+piece for your business. So, in this lesson,  
+[1314.3] I'm going to break down the different types 
+of AI visibility, show you the data on how  
+[1318.7] often each one actually happens, and help you 
+figure out which type matters most for you.  
+[1324.7] Let me walk you through the three types of AI 
+visibility, and I want you to think about which  
+[1328.5] one applies to your business as I go through each. 
+The first is cited and linked. This is the one  
+[1334.0] everyone thinks about. AI includes a link to your 
+page and its sources. The user can click through  
+[1339.5] and land on your site. This is the best case for 
+direct traffic and it's the easiest to measure.  
+[1344.8] The second is mentioned but not linked. 
+AI says your brand in its response but it  
+[1349.8] doesn't give the user a link to click. You don't 
+necessarily get the direct traffic or any traffic  
+[1355.8] but the user now knows your name. And if 
+they're interested, what are they going to do?  
+[1360.3] They're going to search for you. This is 
+basically a word of mouth recommendation at scale.  
+[1364.9] And the third is not visible at all. AI doesn't 
+mention you. It doesn't link to you. you're just  
+[1370.6] not in the conversation. And this is actually 
+important to know because you can't fix what you  
+[1375.7] don't know is broken. Now, here's the thing. Most 
+people assume that when AI mentions your brand,  
+[1380.8] it's probably including a link. Well, not exactly. 
+On average, only about 28% of AI mentions include  
+[1387.9] a link. That means roughly seven out of 10 times 
+your brand comes up in an AI response, there's no  
+[1393.4] link attached. And it varies a lot by platform. 
+Perplexity is the most generous, about 51.6 6% of  
+[1400.4] mentions get a link. AI mode is around 36.8%. 
+Chat GBT is at 26.9% and AI overviews only 10.7%.  
+[1410.7] So if you're mostly tracking AI overviews, almost 
+nine out of 10 times your brand shows up, there's  
+[1416.6] no link. Now, you might think that means most AI 
+visibility is low value since there's no click.  
+[1423.2] But here's something that might surprise you. 
+When we weighted these mentions by search volume,  
+[1427.9] basically how many people are likely asking 
+similar questions, the ones that do include a link  
+[1434.0] tend to appear on much higher traffic queries. For 
+example, on Perplexity, links show up in about 78%  
+[1441.6] of total impressions, even though they're only in 
+51% of individual mentions. On Gemini, it's even  
+[1448.6] more dramatic. Links appear in 71% of impressions 
+despite being in only 16.8% 8% of mentions.  
+[1456.1] So, the takeaway here is this. Citations 
+are relatively rare, but when they happen,  
+[1461.2] they tend to happen on the ones with the most 
+eyeballs. But that doesn't mean unlin mentions  
+[1466.1] are worthless. Far from it. Think about how LLMs 
+actually work. They learn by reading the web.  
+[1472.2] And every time your brand name appears on a 
+credible site connected to a specific topic,  
+[1477.2] that becomes another training example. The more 
+the model sees your brand associated with a topic,  
+[1482.3] the more confidently it mentions you when someone 
+asks about that topic. It's like when you hear  
+[1487.3] peanut butter, you think jelly. Or when you hear 
+Tesla, you think electric cars. LMS build these  
+[1493.4] same associations. And unlin mentions are what 
+feed them. And there's real data to back this up.  
+[1499.8] In a study of 75,000 brands, branded web mentions 
+had the strongest correlation with AI visibility,  
+[1506.2] a 0.664 664 correlation with showing up in 
+AI overviews that's stronger than backlinks,  
+[1512.3] domain rating, referring domains, 
+or any other traditional SEO metric.  
+[1517.4] So even when AI doesn't give you a link, just 
+being mentioned is building your brand's presence  
+[1522.7] in the model. It's the long game and it compounds 
+over time. Now, there's another layer to this.  
+[1528.2] Not all AI responses look the same and the 
+type of response matters for your business.  
+[1534.3] For example, some queries trigger step-by-step 
+guides like how to fix a leaky faucet,  
+[1538.9] how to set up Google Analytics, and if you're 
+a service-based business or you create how-to  
+[1543.3] content, these can be opportunities if you can 
+get AI to recommend you as an expert. Then you  
+[1548.9] have direct answers like what's the capital of 
+France? If you're a publisher orformational brand,  
+[1554.8] being the source AI sites for factual answers 
+can build massive authority, but you probably  
+[1560.1] won't get a click from these since AI gives the 
+answer directly. And then there's video citations.  
+[1565.2] We covered this in the last lesson. YouTube is 
+one of the most cited domains across AI platforms.  
+[1571.1] And if you're a creator, your videos can show up 
+directly in AI responses. And some people prefer  
+[1576.8] watching videos over reading text. So here's 
+what I want you to take away from this lesson.  
+[1581.8] AI visibility isn't binary. You're not 
+just visible or invisible. It's a spectrum.  
+[1588.0] And the type of visibility that matters most 
+depends entirely on your business. If you sell  
+[1593.2] a product, you want your brand showing up when 
+people ask about your category. For example,  
+[1598.7] a query like best golf balls surfaces tons 
+of different brands and models and someone  
+[1604.2] can literally click through from the AI response, 
+land on a shopping result or the manufacturer site  
+[1609.8] and buy something right away. That's a citation 
+doing real work. If you're a publisher or  
+[1615.0] content creator, training data visibility 
+is your long gate. Every article AI cites,  
+[1620.6] every video it surfaces reinforces your authority 
+in the model. And if you're not yet visible, well,  
+[1627.9] that's why you're taking this course. Now, if you 
+want to see where you stand in AI search, go to  
+[1632.9] HS brand radar and search for your website. And 
+right away, you'll see how you stack up against  
+[1638.2] competitors across different AI platforms. And you 
+can filter by mentions, which are when your brand  
+[1643.4] is named but not linked. citations, which is when 
+AI actually links to your site, impressions, and  
+[1649.8] share a voice. The gap between your impressions 
+and your mentions is your opportunity. If AI is  
+[1655.6] responding to queries about your topic, but not 
+naming you, that's exactly where you need to  
+[1660.8] focus. And that's exactly what we'll be covering 
+in module 2, where we'll cover AEO, strategy,  
+[1666.7] research, targeting, and gaps. I'll see you 
+there. Hey, it's Ammo and welcome to the second  
+[1672.0] module in our AI search course. Now, in module 
+one, we covered how AI search actually works,  
+[1677.6] the mechanics, the platforms, and what winning AI 
+visibility looks like. In this module, I'm going  
+[1683.2] to walk you through an AEO strategy that works 
+in two phases. First, we'll assess where your  
+[1688.0] brand stands today, figuring out exactly where 
+the gaps are. Then, we'll move on to discovery,  
+[1693.1] where we'll find the keywords and prompts people 
+use to get information related to your business.  
+[1698.2] So, let's start with step one, assess. In 
+this lesson, I'm going to walk you through  
+[1702.1] how to run a brand gap analysis. A brand gap 
+analysis measures the difference between where  
+[1707.2] your brand should be showing up and where it 
+actually is. So, this is in Google search,  
+[1712.5] AI results, and basically across the web. It 
+examines everything shaping your discoverability  
+[1717.8] and reputation from how AI describes you to 
+which competitors are cited instead of you. So,  
+[1724.0] the first step in this analysis is to map out your 
+branded entities. Before you can find your gaps,  
+[1729.6] you need to get clear on what you're actually 
+measuring. And here's the thing, your brand gets  
+[1734.7] referred to differently by different people. 
+So, you want to map out your main brand name,  
+[1739.5] any subbrands, product names, proprietary 
+features, proprietary metrics, and even personal  
+[1745.5] brands associated with your company. For example, 
+at Hrefs, we'd map out the main brand, Hrefs,  
+[1751.3] product brands like Site Explorer, Brand Radar, 
+and AI content helper, proprietary metrics like  
+[1757.0] domain rating and traffic potential, and personal 
+brands like Tim Solo, Patrick Stocks, Ryan Law,  
+[1763.0] and Glenn Alaw. Each of these has its own 
+visibility profile in search and AI results.  
+[1768.6] And you can repeat the analysis I'm about to show 
+you for each one. Once you have your list, connect  
+[1773.4] each entity to the topics and attributes people 
+should associate with it. Search engines and LLMs  
+[1779.5] don't understand brand names on their own. They 
+infer meaning from how your brand is described and  
+[1784.7] discussed. So, you need to clarify what problems 
+you solve, what qualities you're known for,  
+[1790.2] and what context you belong in. A quick way to 
+do this is keyword research. Look for recurring  
+[1795.3] adjectives, modifiers, and descriptive 
+phrases people use alongside your brand  
+[1799.7] or category. things like affordable, AI powered, 
+enterprisegrain, whatever applies to your space.  
+[1806.8] This gives you your benchmark for what your brand 
+should be known and found for. Now, let's move on  
+[1811.6] to the second step, which is to run your audit in 
+hres. Start by entering your brand's website into  
+[1816.7] site explorer. You'll get a dashboard of baseline 
+metrics, domain rating, referring domains,  
+[1821.6] organic keywords, organic traffic, and traffic 
+value. This gives you your traditional SEO  
+[1826.6] snapshot. But what we really care about in the 
+context of AEO are the AI citation metrics which  
+[1832.6] give you a snapshot of your brand's visibility 
+in AI search across different platforms.  
+[1837.9] Clicking into any of those takes you to the brand 
+radar report for that platform which is where the  
+[1842.3] real audit happens and there are four key things 
+to pay attention to. First are mentions which are  
+[1847.9] the number of times your brand is mentioned 
+in AI responses. Then we have citations which  
+[1853.0] are the number of times your website is actually 
+cited as a source. impressions, an estimation of  
+[1858.7] exposure based on how often responses containing 
+your brand are shown, and AI share a voice,  
+[1864.5] how often your brand is mentioned compared to your 
+competitors. Now, the real power of Brand Radar is  
+[1870.0] in its filters. This is where you can isolate the 
+exact scenarios that matter. For example, you can  
+[1875.6] filter for prompts that mention your brand name 
+in the AI platform of choice. You can filter for  
+[1880.4] responses that mention your brand but don't site 
+your website. Those are miscitation opportunities.  
+[1887.0] You can also add a competitor and then filter for 
+queries where they're mentioned but you're not.  
+[1892.2] And you can look at specific topics to see 
+whether AI associates them with your brand  
+[1896.7] or someone else's. Now take note of these numbers 
+and let's move on to the third step which is to  
+[1902.0] identify your gaps. When you're looking at this 
+data, it helps to think about your gaps across six  
+[1907.4] dimensions. And this is a framework Despina from 
+Atro's laid out in her brand gap analysis guide.  
+[1912.9] The first is your visibility gap. This is where 
+your brand appears less often than competitors in  
+[1917.7] search or AI results. The second is your narrative 
+gap. This is how AI or media describes your brand  
+[1924.0] versus how you actually want to be positioned. 
+For example, maybe you're a premium tool, but AI  
+[1929.5] keeps calling you a budget alternative or your key 
+differentiator just isn't coming through. Third  
+[1935.4] is your topic gap. These are topics you should 
+be associated with but aren't. Like if you're a  
+[1940.7] project management tool, but AI never mentions you 
+when people ask about remote team collaboration.  
+[1946.5] That would be a topic gap. Fourth is your format 
+gap. AI tends to site certain types of content,  
+[1952.4] guides, videos, reviews, comparison pages, and 
+if you're not producing them, that's a gap. For  
+[1958.4] example, in module one, we talked about YouTube 
+being one of the most cited domains. And if your  
+[1963.4] competitors have YouTube content getting cited and 
+you don't, then you've got a content format gap.  
+[1968.9] Fifth is your web mentions gap. These are 
+external sources, listicles, review sites,  
+[1974.0] forums, publications that mention competitors 
+but not you. And as we covered in module one,  
+[1980.7] those third party mentions are one of the 
+strongest signals for AI visibility. And sixth  
+[1986.2] is your demand gap. These are branded queries or 
+searches that signal awareness opportunities you  
+[1991.6] haven't captured. People are searching for things 
+in your space, but your brand name never comes up  
+[1997.2] alongside those searches. Now, when you look at 
+all six together, you get a complete picture of  
+[2003.2] your brand's visibility in AI. Not just how often 
+you show up, but whether you're showing up for the  
+[2008.9] right things in the right way in the right places. 
+So, as you do your brand audit in step two, it's  
+[2016.2] worth adding your prompts to these buckets. And 
+it'll set you up perfectly for the fourth step,  
+[2022.0] which is to prioritize. You're going to find a lot 
+of gaps, and you can't fix everything at once. So,  
+[2028.0] you're going to have to prioritize your efforts. 
+You're generally going to do one of three things.  
+[2033.1] Fix, which is improving or optimizing something 
+that already exists. you're going to build, which  
+[2038.4] is creating new content or pages for opportunities 
+you're not covering at all, or influence, which  
+[2045.3] is strengthening your off-site visibility through 
+outreach and brand mentions. And you want to weigh  
+[2051.0] each opportunity by asking, "How much demand 
+could this drive? Does it support your brand  
+[2056.0] credibility? And does it improve your chances of 
+being cited in AI?" Start with the quick ones.  
+[2062.2] If you have a page that's already ranking but 
+just needs a content update to close a topic gap,  
+[2067.9] that's low effort and potentially high impact. If 
+you're missing from a major listical that all your  
+[2073.3] competitors are on, that's a web meions gap you 
+can close with outreach. Now, as you go through  
+[2078.6] this process, you'll probably find that most of 
+your gaps fall into one or two of the buckets I  
+[2083.4] mentioned before. And that's a good thing because 
+it tells you exactly where to focus so you can  
+[2088.6] create systems around them. and I'll walk you 
+through how to close each type of gap in module 3.  
+[2094.0] From creating content that gets cited to earning 
+mentions from thirdparty sites to optimizing your  
+[2099.6] YouTube presence. So the audit you do right now, 
+it becomes your personalized road map for the rest  
+[2105.9] of this course. Now, one more thing, you can do 
+this exact same audit for your competitors to get  
+[2110.8] a wealth of insights on new topics and gaps 
+that will be relevant to your business. Look  
+[2116.6] at their branded queries to see what users and AI 
+connect to them more strongly than they do to you.  
+[2122.4] Sometimes those are quick wins. You might already 
+have the features, you just haven't created the  
+[2126.9] content that connects them to your brand, or you 
+don't have enough pages that are talking about  
+[2131.8] that feature. We've put together a template 
+you can use to organize all of this and share  
+[2136.0] it with stakeholders. So, I'll link that in the 
+description. Now, you have your baseline saved and  
+[2140.6] a clear picture of where the gaps are. But knowing 
+your gaps is only the first step. You also need to  
+[2146.3] know what opportunities are out there. And keyword 
+and prompt research for AEO is how you do it,  
+[2152.5] but it's a bit different from what you might be 
+used to. There are queries where AI dominates,  
+[2157.2] queries where traditional SEO still wins, 
+and a whole set of platforms most people  
+[2162.4] aren't even thinking about. That's what we'll 
+cover in the next lesson. I'll see you there.  
+[2167.5] Hey, it's Ammo and welcome to the second lesson, 
+which is on keyword and prompt research for AEO.  
+[2172.8] Now, in the last lesson, I walked you through how 
+to run a brand gap analysis, so you should have a  
+[2177.4] clear picture of where your brand is showing up 
+and where it isn't. Now, it's time to find the  
+[2182.0] keywords and prompts to actually go after. And 
+in this lesson, I'm going to walk you through  
+[2186.3] the full keyword research process for both SEO and 
+AEO. Why? Because there's a ton of overlap between  
+[2193.8] the two. And half the battle is really identifying 
+which is which and knowing how to approach them  
+[2199.6] differently. So, the first step is to build 
+your keyword list. And this part honestly hasn't  
+[2204.7] changed that much. You still need two things. Seed 
+keywords, which are broad terms related to your  
+[2209.6] niche, and modifiers, which are add-ons like best 
+or howto that turn those seeds into real searches.  
+[2216.7] Now, a quick way to come up with these is to just 
+ask your AI assistant of choice something like,  
+[2222.0] I'm doing keyword research for my type of site, 
+which makes money through my revenue model.  
+[2227.4] My target audience is this group. Give me 10 
+seed keywords that are one to two words max  
+[2233.6] and five plus modifiers that will help 
+me surface appropriate content formats  
+[2238.5] I can use in my keyword research. The seeds 
+and modifiers should not share the same words.  
+[2244.2] And just like that, you've got a solid 
+list of seeds and modifiers to work with,  
+[2248.6] but these are just the starting point. Take your 
+seeds and paste them into keywords explorer.  
+[2253.2] Then go to the matching terms report and add 
+your modifiers using the include filter. And just  
+[2258.8] like that, you should have hundreds, maybe even 
+thousands of real keyword ideas your audience is  
+[2263.6] actually typing into Google. Now, the second step 
+is to vet those keywords because some of them are  
+[2269.2] a trap. Some of these keywords are going to look 
+incredibly enticing. High volume, high traffic  
+[2274.6] potential, low difficulty scores, all the right 
+metrics, but not all of them are worth targeting.  
+[2280.7] Before you commit to any keyword, it needs to 
+pass three tests. I call this the bid formula.  
+[2286.6] B is for business potential. Ask yourself, if 
+I rank number one for this keyword, does it  
+[2291.9] actually help my business? A keyword like what 
+is espresso has solid volume and low difficulty,  
+[2298.0] but someone searching that isn't looking to 
+buy anything, maybe ever. Compare that to best  
+[2303.3] espresso machine under $500, where the searcher 
+is showing intent and has a budget. Always choose  
+[2310.0] keywords that move the needle. I is for intent. 
+Google the keyword and look at what's actually  
+[2315.3] ranking. If every top result is an e-commerce 
+page and you're trying to rank a blog post,  
+[2320.5] it's not going to happen. The SER tells you what 
+searchers want. Match the intent or move on. And  
+[2327.0] D is for difficulty. You need to choose keywords 
+you actually have a chance at ranking for. Check  
+[2332.1] the referring domains and domain rating of the top 
+ranking pages. In general, the more links and the  
+[2337.3] higher the DR, the tougher the competition. If 
+you see a few low DR sites in the top 10, that's  
+[2343.3] usually a good sign. If a keyword passes all three 
+tests, you should consider targeting it. Unless,  
+[2349.6] and this is where step three comes in, the 
+AI filter. Before you commit to any keyword,  
+[2355.5] there's one more question you need to ask. 
+Can AI fully satisfy the user for this query?  
+[2362.2] Because even if a keyword passes bid, if the 
+AI overview is so good, there's no reason for  
+[2368.4] anyone to click through, that keyword might 
+be a trap. And there's hard data behind this.  
+[2374.6] AI overviews appear on about 21% of all keywords, 
+but for informational queries, it's much higher.  
+[2382.0] Nearly 58% for question queries, 46% for queries 
+with seven or more words, and 99.9% of keywords  
+[2389.8] that trigger AI overviews areformational in 
+intent. So before you commit to a keyword,  
+[2395.9] Google it. Look at what shows up. Put yourself in 
+the searcher shoe and ask, "Am I satisfied with  
+[2401.5] this answer or do I need to click somewhere 
+to learn more?" If the AI overview nails it,  
+[2407.3] that keyword might not be worth targeting the 
+traditional way. But here's the good news. Even  
+[2413.1] though AI is eating clicks for a ton offormational 
+keywords, there's a whole category of searches  
+[2418.7] AI hasn't touched. Free tools, search backlink 
+checker, no AI overview, mortgage calculator,  
+[2426.0] nothing. Word counter, nothing. Why? Because when 
+someone searches for a tool, they need to actually  
+[2432.7] use something. AI can't replace that yet. To find 
+these opportunities, go back to keywords explorer  
+[2438.7] with your broad seeds. Head to the matching terms 
+report and add modifiers like calculator, checker,  
+[2444.4] generator, tool, template, finder, planner, and 
+maker. These are all actionoriented queries where  
+[2451.3] someone needs to do something. AI can't satisfy 
+that yet. So the organic click is still there for  
+[2457.7] the taking. You can also filter for transactional 
+intent directly. Just choose transactional in the  
+[2462.4] intent filter and you'll get queries where people 
+are looking to buy, sign up or take some kind of  
+[2468.3] action. Now the fourth step is to find your 
+AI mention opportunities. A minute ago I said  
+[2473.8] if the AI overview nails the answer, that keyword 
+might not be worth targeting the traditional way.  
+[2481.2] But that doesn't mean you ignore it. These 
+keywords just need to be targeted differently.  
+[2485.7] And that's where AEO comes in. Instead of trying 
+to rank and earn a click, your goal is to get your  
+[2491.1] brand mentioned in the AI response itself. And to 
+do that, you need to know which queries to focus  
+[2496.8] on and which pages AI is pulling from. Now, 
+it helps to know what AI is actually citing.  
+[2502.7] We studied this across AI overviews and chat 
+GPT and found that 43.8% of all cited pages  
+[2509.4] are listicles. And in my opinion, these pages show 
+up so often because they help AI build consensus.  
+[2516.8] So if your brand is mentioned across multiple 
+lists, that's multiple sources recommending you  
+[2521.7] and AI picks up on that. So to find 
+the queries that matter for your brand,  
+[2526.1] go to brand radar and enter your website. Find 
+your brand, hover over the AI platform you  
+[2531.5] want to research and click others only. This 
+shows you that mention gaps where competitors  
+[2536.8] are showing up but you're not. Then filter for 
+queries containing best, top, versus, review,  
+[2543.4] or alternative. And you'll see the queries where 
+AI is mentioning your competitors but not you,  
+[2549.1] and the ones AI is most likely pulling from when 
+looking for brands in your space. This is your  
+[2554.6] short list. Now, one thing to keep in mind, over 
+45% of citations change when AI overviews refresh,  
+[2562.0] and that happens on average every 2 days. So, this 
+isn't a one-time exercise. It's worth revisiting  
+[2568.8] this report regularly to catch new queries as they 
+come in. And that brings us to the fifth step,  
+[2574.6] prompt research. When someone opens 
+Chat GBT, Google AI mode, or Perplexity,  
+[2579.4] they're not typing keywords. They're having 
+conversations. They're saying things like,  
+[2583.6] "I'm a small agency owner looking for a marketing 
+platform. Which one should I choose?" Or,  
+[2588.4] "What's the best way to track rankings if I'm 
+just getting started?" They use natural language  
+[2593.2] with full context and so every person phrases 
+it differently. So you can't approach this the  
+[2599.6] way you would keyword research where you find the 
+exact terms and go after them one by one. With AI,  
+[2605.2] the same question asked 10 different ways can 
+get 10 different answers with 10 different brands  
+[2610.6] mentioned. And on top of that, AI fans each prompt 
+out into many sub queries behind the scenes,  
+[2617.6] most of which have zero search volume and will 
+never repeat. If you're invisible for a topic,  
+[2623.6] it's not about optimizing for one specific prompt. 
+It's about building visibility across that entire  
+[2630.5] topic, which is exactly what we'll cover in 
+module three. So, with your topic list and  
+[2634.9] your prompt gaps mapped out, let's go and close 
+those gaps. I'll see you in the next lesson.  
+[2641.7] Hey, it's Ammo and welcome to the third module 
+in our AI search course. In modules one and two,  
+[2646.4] we covered how AI search works and how to 
+find the keywords and prompts to go after.  
+[2651.1] Now, it's time to actually execute. And that's 
+what this module is all about. And in this first  
+[2656.4] lesson, we're going to be talking about creating 
+content that gets cited. And I've got some data  
+[2661.1] on what AI actually sites to back our strategy. 
+First, content length doesn't matter. We analyze  
+[2667.5] over 174,000 pages cited in AI overviews and the 
+correlation between word count and getting cited  
+[2674.4] is just 0.04. That's basically zero. Over half 
+of all cited pages, 53.4% are under a,000 words.  
+[2684.4] So, if you've been writing 3,000word articles 
+because you think longer content ranks better,  
+[2690.0] that doesn't apply here with AEO. AI 
+doesn't care how long your page is.  
+[2694.7] It cares whether your page answers the 
+question. Second, freshness matters a lot.  
+[2700.5] Content cited by AI is on average 25.7% fresher 
+than what ranks in traditional organic results.  
+[2707.3] And when you look at chat GBT specifically, 89.7% 
+of its top cited pages were updated in 2025.  
+[2714.3] And get this, 76% were refreshed within the 
+last 30 days. Think about that for a second.  
+[2721.7] If your content hasn't been touched in 6 months, 
+you're already at a disadvantage for AI citations.  
+[2728.2] Now, this doesn't mean you should just change the 
+publish date and call it a day. Google can detect  
+[2733.1] that. You need to make meaningful updates to the 
+actual content. We'll talk about how to do that  
+[2738.4] later in this lesson. And the third data point is 
+that format matters. If you remember from the last  
+[2743.9] module, we talked about how 43.8% of all cited 
+pages by chatbt are listicles. Best X, top X,  
+[2752.9] comparisons, reviews. That's not a coincidence. 
+These formats are built for AI because they give  
+[2758.6] clear, structured recommendations that AI can pull 
+from. But lists aren't the only format that work.  
+[2764.8] Datadriven content with original stats also get 
+cited heavily because AI loves citing specific  
+[2770.9] numbers. And comparison content like X versus 
+Y pages perform well because they map directly  
+[2777.0] to how people ask AI questions. So, the key 
+takeaway here is simple. Keep your content fresh,  
+[2784.1] keep it focused, and lean into formats that AI 
+can actually use. Now, let's talk about how to  
+[2790.4] actually structure your content so AI can use it. 
+And here's something a lot of people get wrong.  
+[2796.3] They think they need to write differently for 
+AI. Like, there's some special AI optimized  
+[2801.4] format they need to follow. There isn't. You're 
+writing for humans. AI is trained on what humans  
+[2807.8] find valuable. So content that serves human 
+readers well is content AI wants to site.  
+[2814.1] That said, there are a few principles that help 
+both humans and AI get more out of your content.  
+[2820.1] The first one is bluff, which stands for bottom 
+line upfront. This one's borrowed from military  
+[2826.5] communication, and it's simple. Start every 
+section with the answer, not the backstory.  
+[2832.5] For example, instead of opening a section with, 
+"Over the past few years, link building strategies  
+[2837.3] have evolved significantly due to changes in 
+how search engines evaluate link quality,"  
+[2842.0] you could write, "The most effective way to build 
+backlinks in 2026 is to create original research."  
+[2848.6] Now, here's why this matters. When humans scan 
+a page, they follow what's called an F pattern.  
+[2854.2] They read the beginning closely, skim the middle, 
+and maybe pick up again at the end. LLM show a  
+[2860.0] similar pattern. They weigh the beginning and 
+end of a passage more heavily than the middle.  
+[2865.2] So if your key point is buried three paragraphs 
+into a section, both humans and AI might miss it.  
+[2872.2] So put the answer first, then support it with 
+context and examples. The second principle to  
+[2877.7] apply is atomic content. This means every section 
+on your page should be able to stand on its own.  
+[2884.5] So, when editing your content, ask yourself, 
+if AI pulls just one section from your article,  
+[2890.6] does it still make sense, or does it depend 
+on context from three paragraphs earlier?  
+[2895.9] This matters because AI systems chunk your 
+content into pieces when they process it.  
+[2900.6] Different AI models chunk content differently, 
+and you can't control how they do it. But if every  
+[2906.4] section is self-contained, it doesn't matter where 
+the chunks fall because the meaning survives. A  
+[2912.4] good test you can do is to take any H2 section on 
+your page and read it completely out of context.  
+[2918.4] If it doesn't make sense without the rest of the 
+page, rewrite it so it does. The third principle  
+[2923.9] is entity rich writing. AI understands text by 
+looking at entities and the relationships between  
+[2929.4] them. Entities are things like brands, products, 
+people, places, and specific concepts. So instead  
+[2935.6] of writing this tool helps with SEO, write HF's 
+keywords explorer helps you find keywords with  
+[2941.3] low difficulty and high traffic potential. 
+By providing more entities, relationships,  
+[2946.4] and context, AI has more to work with. And 
+this also ties into how AI picks what to site.  
+[2953.5] The more specific and concrete your content 
+is, the more useful it is when AI is trying  
+[2958.6] to answer a specific question. And the fourth 
+principle is to keep it simple and declarative.  
+[2964.6] Use short sentences and clear subject verb object 
+structure. Basically, try to keep things to one  
+[2970.8] idea per sentence. This isn't about dumbing down 
+your content. It's about making it easy to parse  
+[2976.8] for both people and AI. If a sentence takes two 
+reads to understand, it's probably too complex.  
+[2983.4] Simplify it. Your readers will thank you and 
+AI will have an easier time extracting the key  
+[2988.0] points. Now, these four principles will help you 
+create content that's more likely to get cited.  
+[2993.5] But there are a couple more things worth 
+knowing that can push your chances even further.  
+[2998.2] And the first is something most people don't think 
+about. LMS have a tendency to flatten originality.  
+[3004.9] Like if you come up with an original concept 
+or framework and you're the only one talking  
+[3009.0] about it, AI will often absorb the idea without 
+crediting you. It becomes part of its general  
+[3015.2] knowledge. The way around this is to label your 
+ideas with your brand name. For example, instead  
+[3021.1] of calling something a content scoring matrix, 
+call it the HF's content scoring matrix or your  
+[3026.8] brand content scoring matrix. Define it explicitly 
+and then distribute it widely across your blog,  
+[3034.0] social media channels, podcasts, Reddit, etc. The 
+more places it shows up with your name attached,  
+[3040.5] the harder it is for AI to flatten it into 
+generic knowledge. Now, another thing you  
+[3045.4] can do is refresh what I call sleeper pages. These 
+are pages on your site that used to rank well but  
+[3051.6] have slowly declined over time. They already have 
+the back links. They already have the authority.  
+[3057.1] They just need a refresh. And because freshness 
+is such a strong signal for AI citations,  
+[3063.1] updating these pages can be one of the fastest 
+ways to gain AI visibility. Here's how to find  
+[3068.5] them. Go to site explorer and enter your domain 
+and head to the top pages report. Then sort by  
+[3073.8] traffic change and look for pages with significant 
+declines. What you're looking for are pages that  
+[3079.2] have two things. A decent number of backlinks, 
+which means they already have authority,  
+[3084.1] and a clear traffic decline, which usually means 
+the content has gone stale. Now, before you update  
+[3090.4] anything, make sure it's actually a content issue 
+and not a backlinks issue. If the page never had  
+[3095.6] many referring domains to begin with, updating 
+the content probably won't help. But if it has  
+[3101.5] links and the content is just outdated, that's a 
+high potential opportunity. So now you know how to  
+[3107.3] create and update content that AI actually wants 
+to site. But creating great content is only half  
+[3112.5] the equation. You also need to get mentioned on 
+other people's content, the pages AI is already  
+[3118.6] pulling from. And that's exactly what we'll 
+cover in the next lesson. I'll see you there.  
+[3123.8] Hey, it's Samo and welcome to the second lesson 
+in this module, which is on earning mentions  
+[3127.8] and citations. Now, in the last lesson, we talked 
+about creating content that gets cited. But here's  
+[3133.2] the thing. A lot of AEO isn't about what's on 
+your site. It's about getting mentioned on other  
+[3139.6] people's pages. And not just any pages, the ones 
+AI wants to pull from. Branded web mentions are so  
+[3145.9] important that in our study of 75,000 brands, they 
+had the strongest correlation with visibility in  
+[3151.8] Google's AI overviews, stronger than backlinks, 
+referring domains, and even domain rating. So,  
+[3157.4] in this lesson, I'm going to show you the three 
+types of pages you should be getting mentioned on  
+[3162.0] and how to find the ones that matter most. Let's 
+get started. So, I like to think about mention  
+[3166.8] sources in three tiers. And the reason I use tiers 
+is because not all mentions are created equal.  
+[3172.9] Where you get mentioned matters just as much as 
+how often you get mentioned. According to our  
+[3178.0] data, we found that getting mentioned on highly 
+linked pages has a 0.7 correlation with appearing  
+[3183.2] in Google's AI overviews. That's even higher 
+than the general branded mentions correlation.  
+[3188.3] So, the quality of the page you're on makes a 
+huge difference. Now, let's talk about tier one  
+[3193.3] mentions, which are found in third-party editorial 
+content. These are the hardest mentions to earn,  
+[3199.0] but they're also the most valuable. Think 
+industry publications, review sites like  
+[3203.7] Wire Cutter or Techraar, listicles and comparison 
+posts on authoritative blogs, and YouTube reviews  
+[3209.9] from creators in your space. Why are these so 
+powerful? because they're exactly the kind of  
+[3214.8] pages AI loves the site. Remember, 43.8% of Chat 
+GPT citations are listicles and comparison pages.  
+[3223.3] So, if you're mentioned on those pages, you're in 
+the pool of content AI is already pulling from.  
+[3229.0] Now, to find the right pages to go after, 
+go to brand radar and enter your domain.  
+[3233.5] Then, open the cited domains report. This shows 
+you the top websites that AI is citing for topics  
+[3238.7] related to your brand. You'll see the number of 
+AI responses, the number of pages, and how often  
+[3244.7] each brand is being mentioned. From here, you can 
+identify which sites matter most for your niche.  
+[3250.1] Maybe it's kbb.com for cars or cnet for tech 
+or specific niche blogs in your industry. These  
+[3256.8] are the sites where getting a mention can directly 
+lead to AI visibility. Now, it's important to note  
+[3262.5] that you don't have to wait for AI to start citing 
+a page before you try to get on it. Instead, look  
+[3268.5] for pages that already have a lot of links and 
+cover your topic. Even if they're not cited now,  
+[3273.9] there's a good chance that they'll be cited at 
+some point. You can use content explorer for this.  
+[3279.0] Search for your title and add title colon best 
+or title colon versus along with a minus operator  
+[3286.3] before your brand name. This will surface 
+listicles and comparison posts in your niche  
+[3291.0] where your brand isn't mentioned. Then filter for 
+pages with a good number of referring domains.  
+[3297.2] Next up are tier 2 mentions which can be found on 
+user generated content and community platforms.  
+[3303.2] This includes Reddit, Quora, 
+niche forums and community sites,  
+[3307.1] and these matter more than you might think. Reddit 
+is one of the most frequently cited sources by  
+[3311.3] Chat GBT. It's also one of the foundational 
+training sources for large language models.  
+[3316.3] The play here isn't to spam Reddit threads with 
+your brand name. That'll backfire fast. Instead,  
+[3322.6] find threads where people are asking questions 
+your product or expertise can genuinely answer.  
+[3328.3] If someone's asking what's the best tool for 
+X and your product is actually a good fit,  
+[3333.6] contribute a real answer. You can find these 
+threads through brand radar as well. Look at  
+[3338.1] the cited domains report and see if reddit.com 
+shows up for your space. If it does, dig into  
+[3344.0] which specific threads AI is pulling from and 
+join the conversations that are already happening.  
+[3349.6] Now, if you want to find niche specific Reddit 
+pages that are already ranking well in Google,  
+[3354.1] you can go to site explorer, enter reddit.com, 
+and open the organic keywords report.  
+[3359.7] Filter for keywords ranking in the top five, 
+and add your niche terms to the include filter.  
+[3365.4] And now you've got a list of Reddit pages that are 
+already ranking well in Google and are related to  
+[3370.5] your space. And you can do the exact same thing 
+for niche forums and Q&A sites. Wherever your  
+[3376.2] target audience is having conversations about 
+problems that you solve, that's where you want  
+[3380.8] to be present. Finally, we have tier three, which 
+are your own properties. Some brands own multiple  
+[3386.6] domains. At for example, has detail.com 
+and blogger genen. If these properties  
+[3391.4] are authoritative in their own right, they can 
+serve as additional citation sources for AI.  
+[3396.8] Now, even though you don't have the resources to 
+run multiple sites, the principle still applies.  
+[3402.3] Your YouTube channel, your podcast, your LinkedIn 
+content, these are all indexed and can all show  
+[3408.0] up as sources AI pulls from. Basically, the more 
+places your brand appears in a positive topically  
+[3414.3] relevant way, the more training examples AI has 
+to learn from. Now, earning mentions is one thing,  
+[3420.8] but you also need to keep track of them because 
+mentions can disappear. pages get updated, lists  
+[3426.4] get refreshed, and your brand can get removed 
+without you ever knowing. And on the flip side,  
+[3432.2] sometimes AI picks up wrong information about 
+your brand from outdated or inaccurate sources.  
+[3438.9] So, it's worth doing a regular mention audit. In 
+Brand Radar, you can track your overall mention  
+[3443.8] trends over time. Look for any drops in mention 
+volume. If you find a page that was previously  
+[3449.3] mentioning you, but your brand was removed during 
+an update, that might be worth investigating. And  
+[3454.6] pay attention to sentiment, too. Are AI responses 
+about your brand accurate? Are they positive?  
+[3460.6] If you spot misinformation, your best move is 
+to update your own content first and then reach  
+[3466.5] out to the publisher to request a correction. 
+The faster you fix inaccurate mentions, the  
+[3472.2] less time AI has to learn from them. So, between 
+this lesson and the last one, you've got a clear  
+[3477.6] playbook for earning AI visibility through content 
+and mentions. But there's one platform we haven't  
+[3483.2] talked about yet that deserves its own lesson, and 
+that's YouTube. I'll see you in the next lesson.  
+[3488.8] Hey, it's Ammo and welcome to lesson three, which 
+is on YouTube optimization for AI visibility. Now,  
+[3494.2] in the last two lessons, we covered how to create 
+content that gets cited and how to earn mentions  
+[3499.2] on other people's pages. But there's one platform 
+that deserves its own conversation, and that's  
+[3504.8] YouTube. Why? Because YouTube is the most cited 
+domain in Google's AI overviews. And get this,  
+[3512.1] according to our data, YouTube mentions have 
+a 0.737 correlation with chat GBT visibility.  
+[3519.8] That's the strongest correlation of any factor 
+we study. And there's a reason for that. GBT4  
+[3525.8] was trained on over a million hours of YouTube 
+transcripts. So YouTube isn't just a platform  
+[3531.2] AI sites, it's a platform AI learns from. So, 
+in this lesson, I'm going to walk you through  
+[3536.5] a three-step process to get your YouTube 
+videos in front of AI. Let's get started.  
+[3542.1] So, the first step is to find what's already 
+working on YouTube in your niche. And the key  
+[3547.1] idea here is that you want to target what I call 
+search hits rather than viral hits. A viral hit  
+[3553.4] can get you a spike of views and it can keep 
+spreading based on a YouTube user's interests.  
+[3558.6] But once the YouTube algorithm has exhausted 
+the interested people, it dies. a search hit.  
+[3564.1] It gets you consistent traffic from both Google 
+and YouTube search month after month because  
+[3569.6] people are actively searching for that topic. And 
+search hits are exactly the kind of videos AI is  
+[3575.8] likely to pull from. And that's because if Google 
+is already ranking a YouTube video for a keyword,  
+[3581.0] there's a good chance AI overviews will site it, 
+too. On top of that, titles for search videos  
+[3586.3] tend to be very clear about what the video is 
+about, whereas viral hits, not so much. So,  
+[3592.3] here's how to find these topics. Go to site 
+explorer and enter www.youtube.com/watch.
+[3598.5] Then, open the organic keywords report. This shows 
+you every keyword that YouTube videos are ranking  
+[3603.6] for in Google. Now, filter for keyword rankings 
+in the top three and add your niche terms to  
+[3609.0] the include filter. What you'll get is a list of 
+topics where YouTube videos are already ranking  
+[3614.4] at the top of Google and are related to your 
+space. Now, let's move on to the second step,  
+[3619.6] which is to actually create videos that rank. 
+Once you found your topics, you need to make  
+[3624.7] sure your video is set up to rank in Google. And 
+there's a checklist I follow for this. First,  
+[3630.0] your title needs to contain the keyword people are 
+searching for. This isn't the place for clever or  
+[3634.9] clickbaity titles. If the keyword is how to use 
+Google Docs, that should be right in your title.  
+[3641.6] Save the creativity for the thumbnail. The 
+title handles the keyword. The thumbnail  
+[3646.2] sells the click. Second, your description needs 
+to be a real summary of the video. Just write a  
+[3651.7] summary of what your video covers and add your 
+target keyword in the first couple of lines.  
+[3656.6] Google reads this, AI reads this, and viewers 
+read it, so make a count. Third, add timestamps.  
+[3664.4] Timestamps turn into YouTube chapters, and those 
+chapters can show up in Google for specific  
+[3669.4] queries. So, if your video covers five tips and 
+someone searches for tip number three, Google  
+[3675.8] can link directly to that chapter. It's basically 
+free extra visibility for like 2 minutes of work.  
+[3682.2] Fourth, say the keyword in your video. And 
+this one's important. Google understands audio.  
+[3687.6] Liz Reed, who's VP of search at Google, has 
+said that Google can understand audio content  
+[3692.5] and video content. So, if your video is 
+about the best protein powder for repair,  
+[3697.3] actually say those words in the video. Don't put 
+it in the title and hope for the best. And fifth,  
+[3703.0] match the format to what's already ranking. 
+If tutorials are dominating the search results  
+[3708.0] for your keyword, make a tutorial. If listicles 
+rank, make a listicle. Don't fight the format.  
+[3714.9] Look at what's working and match it because 
+you're matching the intent of the searcher.  
+[3719.8] Now, none of this is complicated, but it's the 
+difference between a video that gets buried and  
+[3724.6] a video that shows up every time someone searches 
+for that topic. And that brings us to the third  
+[3729.9] step, which is to layer in AI visibility. So, at 
+this point, you've got a video that's optimized  
+[3735.2] for Google search. But here's where you take it a 
+step further for SEO. Go to Brand Radar and enter  
+[3740.4] a popular brand or YouTube channel and go to the 
+topics report. Then set a filter where the domain  
+[3745.8] mentioned is YouTube.com. Now, you can see exactly 
+which queries AI is pulling YouTube videos into.  
+[3752.2] So, go and create content around those topics. 
+And as for how to actually rank there, it comes  
+[3757.4] back to what we already covered, pick the right 
+keyword, make a thorough, well optimized video,  
+[3763.2] and be comprehensive without wasting people's 
+time. And here's one more thing to keep in mind.  
+[3769.7] Remember, every video you publish on YouTube 
+is potentially training data for AI models.  
+[3775.6] So even if a video doesn't get cited right away, 
+the content is being absorbed. The more helpful,  
+[3782.2] specific, and well ststructured your videos 
+are, the more likely AI is to learn from them  
+[3787.5] and eventually recommend them. So, that covers 
+content mentions, and YouTube, but there's  
+[3792.6] a technical side to AEO that most people skip 
+entirely. Things like structured data, robots.txt,  
+[3799.6] and making sure AI can actually access your site 
+in the first place. And that's what we'll cover in  
+[3804.8] the next lesson. I'll see you there. Hey, it's 
+Samo and welcome to the fourth lesson in this  
+[3809.6] module, which is on the technical side of AEO. 
+Now, I know technical can sound intimidating,  
+[3815.8] but this lesson isn't about rewriting your site's 
+code. It's about making sure that AI can actually  
+[3821.4] access and understand your content. And while 
+access and understand might sound rudimentary  
+[3826.8] for some of you, the reality is a lot of sites are 
+accidentally blocking AI without even knowing it.  
+[3834.0] According to our data, around 5.9% of 140 
+million websites are blocking GBTO, which is  
+[3841.7] Open AI's crawler. That's millions of sites that 
+are invisible to ChatGBT. So, in this lesson, I've  
+[3848.4] got six technical checks and tips for you to make 
+sure AI can find you so that it can promote you.  
+[3855.0] Let's get started. So, the first thing 
+you need to check is your robots.txt file.  
+[3860.0] Robots.txt txt is a file on your site that 
+tells crawlers what they can and can't access.  
+[3866.1] And the thing is, it's not just Google's crawler 
+you need to think about anymore. There are now  
+[3871.0] dozens of AI specific bots that crawl the web. 
+The main ones you should know about are GPTbot  
+[3876.8] and OAI searchbot from OpenAI, Claudebot from 
+Anthropic, and Google extended from Google. If  
+[3883.8] any of these are blocked in your robots.txt, txt, 
+you're asking those AI platforms not to crawl your  
+[3890.1] content. And assuming they obey your rules, they 
+sure won't be recommending your pages then if they  
+[3895.9] don't know what's on them. Now, you might not have 
+blocked these bots intentionally, but a lot of  
+[3900.2] sites inherit robots.txt rules from templates or 
+old configurations, and some platforms add blocks  
+[3908.0] by default. For example, Cloudflare has a feature 
+called instruct AI bot traffic with robots.txt.  
+[3915.0] That's now enabled by default. When this is on, 
+Cloudflare automatically updates your robots.txt  
+[3921.9] to signal that your content shouldn't be used for 
+AI training. So, if your site is on Cloudflare,  
+[3927.8] you could be blocking AI crawlers without even 
+realizing it. So, the first step is simple. Go to  
+[3933.0] your doommain.com/root.txt and look for any lines 
+that mention GPTbot, Claudebot, Google extended,  
+[3941.1] or OAI searchbot. If you see a disallow rule next 
+to any of those, you're blocking that AI crawler.  
+[3948.2] You can also use HF site audit to check this. Run 
+a crawl on your site and it'll flag any robots.txt  
+[3954.4] rules that might be blocking AI crawlers. Now, 
+while we're on the topic of files AI reads,  
+[3959.6] I want to make a quick note on something 
+you might have heard of called LLM.txt.  
+[3964.5] This is a proposed standard kind of like 
+robots.txt, but specifically designed to  
+[3969.4] tell AI systems about your site. The idea is 
+that you create a file atyoudommain.com/lms.txt
+[3978.0] that gives AI a summary of who you are, what your 
+site covers, and where to find your most important  
+[3984.2] content. It's useful in theory, but as of right 
+now, no major LLM provider officially supports it.  
+[3991.1] OpenAI doesn't use it. Anthropic publishes one 
+on their own site, but hasn't confirmed their  
+[3996.7] crawlers actually read it, and Google hasn't 
+adopted it either. So, should you create one?  
+[4003.2] Well, I don't think it'll hurt you, but I wouldn't 
+prioritize it over the other things we've talked  
+[4007.5] about in this lesson. Robots.txt is still the 
+file that actually matters most right now.  
+[4013.1] All right, the second thing to check is how your 
+site handles JavaScript. Some AI platforms can  
+[4018.5] render JavaScript and some can't. Without getting 
+too technical, Gemini and Copilot can render JS  
+[4024.6] while ChatGpt's crawler does not. So if 
+your content relies on JavaScript to load,  
+[4029.7] which is common with single page apps and 
+some React or Angular frameworks, ChatGBT  
+[4034.9] literally can't see your content. It visits 
+the page and gets an empty shell. The fix here  
+[4040.8] is serverside rendering, which means your server 
+sends the fully rendered HTML to the crawler  
+[4046.3] instead of relying on JavaScript to build the page 
+in the browser. If you're already doing this for  
+[4051.5] SEO, you're covered. If not, it's worth looking 
+into, especially if AI visibility matters to you.  
+[4058.4] A quick way to test this is to disable JavaScript 
+in your browser and visit your own site.  
+[4063.5] If the content disappears, you have a JavaScript 
+rendering issue that's affecting AI crawlers, too.  
+[4069.6] The third thing to consider is page speed. Now, 
+you might be thinking, page speed is an SEO thing,  
+[4074.9] not an AEO thing, but it can actually matter more 
+for AI retrieval than for traditional search.  
+[4082.0] When AI systems retrieve information in 
+real time, they're fetching, parsing,  
+[4087.4] and chunking your pages on the fly. And 
+if your page takes too long to load,  
+[4092.4] it can get dropped before it's even scored. 
+So, it won't be making it into an AAI response,  
+[4097.9] even if the content is great. The good news is 
+that if you've already optimized your core web  
+[4102.6] vitals for SEO, you're most of the way there. Fast 
+loading pages with clean HTML benefit both Google  
+[4109.7] and AI systems. And that brings us to the 
+fourth tip. Create clean HTML structure.  
+[4116.0] This one's straightforward. AI systems parse your 
+content by following your HTML structure. So,  
+[4121.4] if your headings are logical, your sections are 
+well organized, and your paragraphs are focused  
+[4126.3] on one idea each. AI has an easier time extracting 
+the right information. This ties directly back to  
+[4133.9] the content principles we covered in lesson 3.1, 
+bluff, atomic content, and entity rich writing.  
+[4141.1] Those principles aren't just about writing style. 
+They're about making your content technically  
+[4146.2] parsible for AI. So, when you're structuring 
+your pages, use proper heading hierarchy.  
+[4151.8] H1 for the title, H2s for the main sections, and 
+H3s for subsections. And make sure each section  
+[4158.8] can stand on its own because AI might chunk your 
+content at any heading boundary. The fifth tip  
+[4164.9] is about schema markup. Schema markup, which is 
+also called structured data, is code you add to  
+[4170.5] your pages to help search engines understand your 
+content. Things like article schema, FAQ page,  
+[4176.7] how-to, and local business. Now, does it help 
+with AEO? Honestly, the evidence is mixed. There's  
+[4184.5] no confirmed data that adding schema directly 
+improves your chances of being cited by AI, but it  
+[4191.0] doesn't hurt. And if you're already using it for 
+SEO, there's no reason to remove it. I wouldn't  
+[4196.6] spend a ton of time on schema specifically for 
+AEO, but if you're setting up a new page, adding  
+[4202.5] the right schema types is a good habit that makes 
+your content easier for any system to understand.  
+[4208.1] All right, the sixth tip that I have for you 
+is to optimize for AI hallucinated URLs. AI  
+[4213.5] assistants sometimes make up URLs that don't exist 
+on your site. They'll recommend a page to a user,  
+[4219.5] the user clicks it, and they hit a 404 error. And 
+this happens a lot more often than you'd expect.  
+[4226.1] According to our data, AI assistants send visitors 
+to 404 pages 2.87 times more often than Google  
+[4234.1] search does. And Chat GPT is the biggest offender 
+with about 1% of its clicked URLs leading to 404  
+[4241.4] pages. Now, rather than letting that 404 
+be the end of a visitor's browsing journey,  
+[4246.4] you should either fix or optimize those pages to 
+get more out of them. You can do that by checking  
+[4251.3] your analytics for pages that are getting traffic 
+from AI referers but returning a 404 status.  
+[4257.3] If you spot a hallucinated URL that's getting 
+consistent traffic, set up a redirect to the most  
+[4262.8] relevant real page on your site. That way, you're 
+capturing traffic that would otherwise be lost.  
+[4268.9] Now, while creating content and getting cited is 
+a big part of AEO, it's only part of the picture.  
+[4274.4] You also need to know if it's actually working. 
+And that's exactly what we'll be covering in  
+[4279.4] module four, which is all about measuring and 
+tracking your AI visibility. I'll see you there.  
+[4285.4] Hey, it's Samo and welcome to module four in 
+HF's AI search course. Now, in module three,  
+[4290.3] we covered how to create content, earn mentions, 
+and optimize YouTube videos to get mentioned and  
+[4296.1] cited in AI search. And we also talked about how 
+you can optimize for the technical side of AEO.  
+[4302.5] So, now you've got a playbook for execution. 
+But here's the thing. None of that matters  
+[4308.3] if you can't measure whether it's working. And 
+that's what this module is all about. Now, I'll  
+[4313.4] be upfront with you. Measuring AI visibility is a 
+lot harder than measuring results from traditional  
+[4318.8] SEO. With SEO, you've got Google Search Console 
+giving you impressions, clicks, and rankings.  
+[4324.2] With AI search, a lot of that data either doesn't 
+exist or is hidden from you. But that doesn't mean  
+[4329.7] you're flying blind, because there are three ways 
+to track your AI visibility. And in this lesson,  
+[4335.0] I'm going to walk you through how to 
+set each one up. Let's get started.  
+[4339.0] So, the first thing you should track is AI 
+referral traffic to your site. This is when  
+[4343.4] someone clicks a link from Chat GPT, Perplexity, 
+Claude, or another AI platform and lands on your  
+[4349.1] site. In analytics tools like Google or HF's web 
+analytics, it'll show up as a referral visit.  
+[4355.5] This is helpful in knowing how many people are 
+finding you because of AI. But here's where it  
+[4360.4] gets tricky. Not all AI platforms pass referral 
+data properly. Some of them strip it out entirely,  
+[4367.7] which means the visit shows up as direct traffic 
+in G4. And if it does that, then there's no real  
+[4373.5] way to know that the traffic came from AI. For 
+example, ChatGpt source links in search results  
+[4379.5] pass referral data properly. But incontent links 
+on paid accounts use a no referral attribute,  
+[4385.6] so those visits are actually invisible. Claude 
+tracks properly. Perplexity tracks on the web  
+[4391.2] but not on its desktop app. Copilot tracks on the 
+web but not on Windows. And Grock doesn't pass  
+[4397.0] referral data at all. So the key takeaway here is 
+this. Use AI referral traffic to understand the  
+[4404.7] general trend of which AI platforms are sending 
+you customers and visitors. But understand  
+[4410.8] that what you see in your analytics is likely an 
+undercount. Now with that caveat out of the way,  
+[4419.5] let me show you how to set this up. If you're 
+using G4, you'll want to create a custom channel  
+[4421.6] group that isolates AI traffic. Go to admin, 
+then data display, then channel groups. Copy  
+[4428.0] your default channel group, and add a new channel 
+called AI traffic. Then set the source to match a  
+[4433.7] reax that includes chatgpt.com, perplexity, 
+gemini.google.com, copilot.microsoft.com,  
+[4442.0] claw.ai, and deepseeek.com. Once that's set up, 
+go to reports, then acquisition, then traffic  
+[4449.0] acquisition, and select your new channel group. 
+Now you can see the traffic AI is sending you,  
+[4454.4] the pages it's directing people to, and how 
+those visitors behave compared to other channels.  
+[4460.5] Now, if you want something simpler than G4, Hrefs 
+has a free tool called Web Analytics that does  
+[4466.2] this automatically. It has a built-in AI search 
+channel, so you don't have to set up any custom  
+[4471.6] groups. It also separates unknown traffic 
+from direct traffic, which J4 doesn't do.  
+[4478.0] That means you can get a clearer picture of 
+where your traffic is actually coming from.  
+[4482.5] All right, so once you've got AI traffic set up, 
+there are two things I'd pay attention to. First,  
+[4487.3] look at which pages are getting AI traffic. These 
+are the pages AI is already recommending to users.  
+[4493.6] Make sure you keep these up to date, keep them 
+accurate, and have clear calls to action. If AI is  
+[4498.9] sending people to a page that hasn't been updated 
+in a year, it'll probably stop sooner than you'd  
+[4504.5] like. And second, look at your important pages 
+that aren't getting AI traffic. If you've got a  
+[4510.7] key product page or a highv value blog post that's 
+getting zero AI referrals that should be getting  
+[4516.3] it, that's worth investigating. It could be a 
+content issue, a crawling issue, or it could just  
+[4521.8] mean AI isn't surfacing that topic yet. The second 
+thing to track is AI bot activity on your site.  
+[4528.3] This one's a bit different. Instead of tracking 
+the humans who click through from AI, you're  
+[4533.1] tracking the AI bots themselves, the crawlers that 
+visit your site to read and index your content.  
+[4539.6] And here's something most people don't realize. AI 
+bots visit your pages far more often than humans  
+[4546.1] do. So, the pages they're hitting the most are 
+likely your strongest citation candidates. Now,  
+[4551.5] there are two types of AI bots to know about. The 
+first type is training bots like GPTbot and Google  
+[4557.4] extended. These take your content and use it to 
+train AI models. The second type is search and  
+[4563.7] citation bots like ChatGpt user and OI search 
+bot. These fetch your pages in real time when  
+[4570.4] a user asks a question. These are the ones that 
+can actually drive referral traffic to your site.  
+[4576.1] To track bot activity, you can use server logs 
+if you have access to them. But the easier way is  
+[4581.0] through HF's bot analytics, which has a Cloudflare 
+integration that shows you exactly which AI bots  
+[4586.5] are visiting your site, how often, and which 
+pages they're focusing on. And this works with  
+[4591.5] a free Cloudflare plan, too. Now, what you're 
+looking for here are patterns. If a citation bot  
+[4596.8] is hitting a specific page repeatedly, that page 
+is likely being used as a source in AI responses.  
+[4603.3] And if there are important pages that bots aren't 
+visiting at all, that could mean they're hard to  
+[4608.2] discover, which ties back to the internal linking 
+and site structure we talked about in module 3.  
+[4614.4] All right, the third thing to track is 
+self-reported attribution. This one's the simplest  
+[4618.8] to explain, but it might be the most important 
+for proving the value of AEO to your team  
+[4624.2] and to your clients. You see, a lot of the impact 
+of AI visibility doesn't show up in your analytics  
+[4629.3] at all. Someone asks ChatGBT for a recommendation. 
+They get your brand name, then they go to the  
+[4634.2] browser bar and they type it directly in there. 
+That shows up as direct traffic or they Google  
+[4639.7] your brand name after hearing about you from AI. 
+That's going to show up as organic search traffic.  
+[4645.0] So the only way to capture this is to ask people 
+directly. Add a how did you hear about us question  
+[4650.7] to your signup flow, your checkout process or 
+your post purchase survey. include options like  
+[4656.6] AI assistant, chat GPT, Perplexity, etc., 
+and AI search like Google AI overviews.  
+[4663.3] At Hrefs, around 3% of our conversions came from 
+AI over the last year based on self-reported data.  
+[4670.3] And our AI visitors convert at a much higher rate 
+than organic search visitors. But we would never  
+[4676.4] have known that without asking. So, if you only 
+do one thing from this lesson, add that question  
+[4682.0] to an entry survey. It's the most direct way to 
+connect AI visibility to actual business results.  
+[4688.8] Now, these three pillars work best when you 
+use them together. Referral traffic tells you  
+[4693.9] what AI is sending to your site. Bot analytics 
+tell you what content AI is paying attention to.  
+[4700.0] And self-attribution tells you what's actually 
+driving revenue. No single source gives you  
+[4705.7] the full picture, but together they give you a 
+pretty clear view of how AI is interacting with  
+[4711.1] your brand and where you should focus your 
+efforts. And on top of these three pillars,  
+[4716.0] you've still got brand radar tracking your AI 
+visibility across platforms, which I showed you  
+[4720.9] how to do back in module 2. So now that you've 
+got your analytics set up, the big question is,  
+[4726.6] is all of this actually worth it? What's the ROI 
+of AEO? and what should you actually be doing on a  
+[4733.0] weekly and monthly basis to keep growing your AI 
+visibility? That's what we'll cover in the next  
+[4739.0] and final lesson. I'll see you there. Hey, it's 
+Ammo and welcome to the final lesson in HF's AI  
+[4744.8] search course. Now, throughout this course, we've 
+covered everything from how AI search works to how  
+[4750.7] to find the right keywords and prompts to creating 
+and optimizing content, how you can earn mentions,  
+[4756.2] and even how to set up your analytics for AEO. But 
+there are three questions I haven't answered yet  
+[4762.4] that are super critical to know. Is AEO actually 
+worth it? How do you know if you're making  
+[4768.0] progress? And what should you actually be doing 
+on a regular basis to keep growing? So that's what  
+[4774.4] this lesson is about. Let's get into it. So let's 
+start with a big question. Is AEO actually worth  
+[4780.4] your time? Now I'll be honest. If you look at raw 
+traffic numbers, AI search is still relatively  
+[4786.2] small. According to our data, AI referral traffic 
+accounts for about 0.25% of a site's total traffic  
+[4793.0] on average. And Google still sends about 210 times 
+more traffic than the top AI platforms combined.  
+[4801.0] So, if you're looking at this purely from a 
+traffic standpoint, you might think it's not worth  
+[4805.7] it. But here's where the story gets interesting. 
+At Hrefs, our AI visitors convert at 23 times the  
+[4812.4] rate of organic search visitors. And we're not 
+alone. Verscell is seeing 10% conversion rates  
+[4818.4] from AI traffic. Tally says AI is their largest 
+acquisition channel and helped boost their ARR by  
+[4824.8] a million dollars. Think about that for a second. 
+The traffic volume is small, but the quality of  
+[4830.6] traffic is significantly higher. And the reason 
+for that is simple. When AI recommends you,  
+[4836.4] it's already explained to the user why you're a 
+good fit. So the traffic arrives prequalified.  
+[4843.6] They're not browsing. They're ready to act. And on 
+top of conversion quality, AI traffic is growing  
+[4850.4] fast. It's grown about 9.7 times since last 
+year. Chat GPT alone has grown 85% since January,  
+[4858.2] it now sends more traffic than Reddit or LinkedIn. 
+So, while the numbers are still relatively small  
+[4864.0] today, the trajectory, it's pretty clear. 
+AI traffic is only going to grow from here.  
+[4871.5] But here's what I think a lot of people miss 
+about AEO. The real value isn't just the  
+[4876.1] clickable traffic. It's the brand awareness that 
+happens inside the AI conversation. Every time AI  
+[4882.6] recommends your product or mentions your brand, 
+that's an impression you never had before. And  
+[4888.4] most of those impressions never result in a click 
+to your site. They result in someone googling your  
+[4893.4] brand name later or engaging with your brand 
+on social media when they see it in their feed  
+[4898.6] because they recognize it. So, the way I think 
+about it is this. AEO isn't an alternative to SEO.  
+[4905.2] It's a new layer on top of it. And the brands 
+that build that layer now, while it's still early,  
+[4911.0] are going to have a massive advantage as AI 
+search continues to grow. Now, the main downside,  
+[4916.9] which we talked about in the last lesson, 
+is that it's not perfectly measurable.  
+[4921.5] But just because you can't measure something 
+precisely, it doesn't mean it's not working.  
+[4926.5] It's kind of like brand marketing. You 
+can't track every billboard to a sale,  
+[4930.8] but you know it shapes how people think about you. 
+AEO is the same way. So, how do you know if you're  
+[4936.9] making progress? Well, if you followed along in 
+module 2, you set up your brand radar baseline  
+[4941.9] and did your first brand gap analysis. Now, it's 
+time to go back and check how things have changed.  
+[4947.5] Pull up your brand radar dashboard and look 
+at four key things. First, AI share of voice.  
+[4953.3] How have you moved relative to your competitors? 
+If your share has grown, your efforts are working.  
+[4959.6] If it stayed flat while a competitor has grown, 
+you need to dig into why. At HFS, we're tracking  
+[4965.2] queries and prompts at scale. So, brand radar, it 
+gives you a really good look at the overall trend.  
+[4972.6] Second, look at cited domains. Are new domains 
+citing you that weren't before? This tells you  
+[4978.6] if your mention earning efforts from module 3 are 
+paying off. Third, topic coverage. Have you closed  
+[4984.9] the gaps you identified? Are there new topics 
+where you're showing up where you weren't before?  
+[4990.2] And fourth, mention sentiment. Is AI saying 
+accurate and positive things about your brand?  
+[4996.4] This is especially important because AI 
+doesn't just repeat what you put on your site.  
+[5001.9] It synthesizes information from everywhere. I'd 
+recommend doing this as a quick monthly check and  
+[5007.6] do a deeper competitive audit quarterly. Now, 
+while we're on the topic of what AI says about  
+[5012.6] you, there's something important that you need to 
+be aware of. AI is vulnerable to misinformation.  
+[5018.6] And I don't mean it in a theoretical way. We 
+actually tested it. We created a completely fake  
+[5024.4] luxury brand, planted three contradicting sources 
+about it across a blog, Reddit, and Medium, and  
+[5030.4] then asked eight different AI platforms about the 
+brand. The results were pretty alarming. After the  
+[5036.0] fake sources were planted, Gemini and Perplexity 
+repeated the misinformation in 37 to 39% of their  
+[5042.8] answers. They cited fake founders, fake cities, 
+fake pricing stories, all presented as verified  
+[5049.8] facts. Now, the good news is that Chat GPT was 
+much more robust. It stayed under 7% and cited  
+[5055.7] the brand's official FAQ in 84% of its answers. 
+But the point is that not all AI platforms are  
+[5062.7] equally resistant to bad information. So, what 
+does this mean for you? It means you need to fill  
+[5067.8] every information gap about your brand with 
+specific and official content. Create an FAQ  
+[5074.2] that directly addresses common questions. 
+Use specific numbers and dates and facts,  
+[5079.8] not just vague claims. Because when AI has to 
+choose between vague truth and specific fiction,  
+[5086.5] it tends to choose the specific fiction. Also, 
+monitor what AI is saying about you regularly.  
+[5092.0] If you spot inaccurate information, the fastest 
+fix is to publish content on your own site that  
+[5097.7] directly contradicts it and then work on getting 
+the third-party source corrected. All right,  
+[5102.8] so let's bring this all together with your AEO 
+action plan. If you're wondering what to do first,  
+[5108.6] here's what I'd focus on this week. Check your 
+robots.txt for AI bot access. This takes about  
+[5114.9] 5 minutes max, and it's the most common technical 
+blocker. Make sure AI can crawl your site. Next,  
+[5121.8] set up your AI analytics. Create the AI traffic 
+channel in G4 or set up HF's web analytics. Add a  
+[5128.4] how did you hear about us question to your signup 
+or checkout flow. Start measuring from day one so  
+[5133.6] you can see how you progress over time. Next, 
+update your most important pages for freshness.  
+[5139.1] Remember, AI content is 25.7% fresher than what 
+ranks in traditional search. Pick your top five  
+[5146.5] to 10 pages and make meaningful updates, new 
+stats, updated examples, current information.  
+[5153.6] Next up, run your brand gap analysis. Set 
+up brand radar if you haven't already, and  
+[5158.8] go through the process we covered in module two. 
+Know where you stand before you start optimizing.  
+[5165.4] And finally, identify your top 10 mention earning 
+targets. Use the cited domains and pages reports  
+[5171.3] in content explorer to find the pages where 
+getting a mention would have the biggest impact  
+[5176.3] on your AI visibility. And then on an ongoing 
+basis, do a monthly brand radar check to track  
+[5182.1] your progress in a quarterly competitive audit 
+to catch bigger shifts and just rinse and repeat.  
+[5188.4] Everything I just mentioned is covered step by 
+step in this course. So if you need a refresher  
+[5193.2] on any of it, just go back to the relevant lesson 
+and then execute. AI SEO or AEO is still early.  
+[5200.9] The tools are evolving, the data is getting 
+better, and the opportunity is only going to grow.  
+[5206.2] So the biggest advantage you can have right now 
+is simply starting before everyone else does.  
+[5212.0] Thanks for watching our AEO course 
+and I'll see you in the next
